@@ -35,18 +35,28 @@ def parse(path):
     meta.update(num=int(num), slug=slug, body=body.strip(),
                 date=date.fromisoformat(meta["date"]))
     words = len(re.findall(r"\w+", body))
+    meta["words"] = words
     meta["minutes"] = max(1, round(words / 230))
     meta["excerpt"] = excerpt(body)
     return meta
 
 
-def excerpt(body, limit=160):
+def excerpt(body, limit=165):
     for para in body.split("\n\n"):
         text = re.sub(r"[*#\[\]]|\(http[^)]*\)", "", para).strip()
         if not text or GREETINGS.match(text) or text.startswith("-"):
             continue
         if len(text) <= limit:
             return text
+        sentences = re.split(r"(?<=[.!?])\s+", text)
+        if sentences and len(sentences[0]) <= limit:
+            out = sentences[0]
+            for s in sentences[1:]:
+                if len(out) + 1 + len(s) <= limit:
+                    out += " " + s
+                else:
+                    break
+            return out
         cut = text[:limit].rsplit(" ", 1)[0].rstrip(",;:—-")
         return cut + "…"
     return ""
@@ -107,10 +117,16 @@ def article_page(it, prev, nxt, parts):
         "headline": it["title"],
         "description": it["excerpt"],
         "datePublished": it["date"].isoformat(),
+        "dateModified": it["date"].isoformat(),
+        "wordCount": it["words"],
         "url": url,
         "mainEntityOfPage": url,
         "image": f"{SITE}/assets/img/og/og-image.png",
         "inLanguage": "en-IN",
+        "about": [
+            {"@type": "Thing", "name": "Digital Marketing"},
+            {"@type": "Thing", "name": "Marketing Agency Operations"}
+        ],
         "isPartOf": {"@type": "Blog", "name": "Building Momentum", "url": f"{SITE}/writing.html"},
         "sameAs": it["source"],
         "author": {"@id": f"{SITE}/#person"},
