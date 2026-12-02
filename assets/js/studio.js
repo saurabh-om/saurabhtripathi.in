@@ -69,6 +69,7 @@
   if (counts.length && !reduce && hasIO) {
     var run = function (el) {
       var target = parseFloat(el.getAttribute('data-count'));
+      el.textContent = '0';
       var start = performance.now();
       var dur = 1400;
       (function tick(now) {
@@ -84,6 +85,6 @@
         cio.unobserve(e.target);
       });
     }, { threshold: 0.6 });
-    counts.forEach(function (el) { el.textContent = '0'; cio.observe(el); });
+    counts.forEach(function (el) { cio.observe(el); });
   }
 })();
