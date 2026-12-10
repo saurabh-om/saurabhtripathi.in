@@ -721,6 +721,14 @@ ul { margin: 0; padding: 0; list-style: none; }
 .essay figure { margin: 2em 0; }
 .essay figure img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); background: #fff; }
 .essay figure.narrow img { max-width: 360px; }
+.essay figure.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart .grid { stroke: rgba(242, 239, 233, 0.12); stroke-width: 1; }
+.chart .track { fill: rgba(242, 239, 233, 0.05); }
+.chart text { font-family: var(--body); font-size: 15px; }
+@media (max-width: 600px) { .essay figure.chart { overflow-x: auto; } .essay figure.chart svg { min-width: 540px; } }
+.chart .axis { fill: var(--muted); }
+.chart .val { fill: var(--fg); font-weight: 600; }
+.chart .ttl { fill: var(--fg); font-family: var(--display); font-weight: 700; font-size: 16px; }
 .essay .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 2em 0; }
 .essay .duo figure { margin: 0; }
 @media (max-width: 600px) { .essay .duo { grid-template-columns: 1fr; } }

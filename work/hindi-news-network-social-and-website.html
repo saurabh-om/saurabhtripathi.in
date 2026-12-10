@@ -117,10 +117,65 @@
 
 <h2>What one decision did</h2>
 <p>December came in at more than 1.2 million views across platforms, against about 525K for October and November combined. Facebook went from 131K to 581K. Instagram from 209K to 457K. YouTube kept climbing to 94K. X went from dormant to active. And it wasn't a one-month spike: reach held and kept compounding through January to March.</p>
+
+<figure class="chart">
+<svg viewBox="0 0 720 290" role="img" aria-label="Monthly views by platform. Facebook 196K, 131K, 581K. Instagram 194K, 210K, 457K. YouTube 53K, 74K, 94K for October, November, December 2025" xmlns="http://www.w3.org/2000/svg">
+<text x="0" y="18" class="ttl">Facebook</text>
+<line x1="0" x2="220" y1="250" y2="250" class="grid"/>
+<path d="M10.7,250.0 V185.4 Q10.7,181.4 14.7,181.4 H58.7 Q62.7,181.4 62.7,185.4 V250.0 Z" fill="#6f6a63"><title>Facebook, Oct 2025: 196K views</title></path>
+<text x="36.7" y="173.4" class="val" text-anchor="middle">196K</text>
+<text x="36.7" y="270" class="axis" text-anchor="middle">Oct</text>
+<path d="M84.0,250.0 V208.1 Q84.0,204.1 88.0,204.1 H132.0 Q136.0,204.1 136.0,208.1 V250.0 Z" fill="#6f6a63"><title>Facebook, Nov 2025: 131K views</title></path>
+<text x="110.0" y="196.1" class="val" text-anchor="middle">131K</text>
+<text x="110.0" y="270" class="axis" text-anchor="middle">Nov</text>
+<path d="M157.3,250.0 V50.6 Q157.3,46.6 161.3,46.6 H205.3 Q209.3,46.6 209.3,50.6 V250.0 Z" fill="#ff751f"><title>Facebook, Dec 2025: 581K views</title></path>
+<text x="183.3" y="38.6" class="val" text-anchor="middle">581K</text>
+<text x="183.3" y="270" class="axis" text-anchor="middle">Dec</text>
+<text x="250" y="18" class="ttl">Instagram</text>
+<line x1="250" x2="470" y1="250" y2="250" class="grid"/>
+<path d="M260.7,250.0 V186.0 Q260.7,182.0 264.7,182.0 H308.7 Q312.7,182.0 312.7,186.0 V250.0 Z" fill="#6f6a63"><title>Instagram, Oct 2025: 194K views</title></path>
+<text x="286.7" y="174.0" class="val" text-anchor="middle">194K</text>
+<text x="286.7" y="270" class="axis" text-anchor="middle">Oct</text>
+<path d="M334.0,250.0 V180.6 Q334.0,176.6 338.0,176.6 H382.0 Q386.0,176.6 386.0,180.6 V250.0 Z" fill="#6f6a63"><title>Instagram, Nov 2025: 210K views</title></path>
+<text x="360.0" y="168.6" class="val" text-anchor="middle">210K</text>
+<text x="360.0" y="270" class="axis" text-anchor="middle">Nov</text>
+<path d="M407.3,250.0 V94.1 Q407.3,90.1 411.3,90.1 H455.3 Q459.3,90.1 459.3,94.1 V250.0 Z" fill="#ff751f"><title>Instagram, Dec 2025: 457K views</title></path>
+<text x="433.3" y="82.1" class="val" text-anchor="middle">457K</text>
+<text x="433.3" y="270" class="axis" text-anchor="middle">Dec</text>
+<text x="500" y="18" class="ttl">YouTube</text>
+<line x1="500" x2="720" y1="250" y2="250" class="grid"/>
+<path d="M510.7,250.0 V235.5 Q510.7,231.5 514.7,231.5 H558.7 Q562.7,231.5 562.7,235.5 V250.0 Z" fill="#6f6a63"><title>YouTube, Oct 2025: 53K views</title></path>
+<text x="536.7" y="223.5" class="val" text-anchor="middle">53K</text>
+<text x="536.7" y="270" class="axis" text-anchor="middle">Oct</text>
+<path d="M584.0,250.0 V228.0 Q584.0,224.0 588.0,224.0 H632.0 Q636.0,224.0 636.0,228.0 V250.0 Z" fill="#6f6a63"><title>YouTube, Nov 2025: 74K views</title></path>
+<text x="610.0" y="216.0" class="val" text-anchor="middle">74K</text>
+<text x="610.0" y="270" class="axis" text-anchor="middle">Nov</text>
+<path d="M657.3,250.0 V220.9 Q657.3,216.9 661.3,216.9 H705.3 Q709.3,216.9 709.3,220.9 V250.0 Z" fill="#ff751f"><title>YouTube, Dec 2025: 94K views</title></path>
+<text x="683.3" y="208.9" class="val" text-anchor="middle">94K</text>
+<text x="683.3" y="270" class="axis" text-anchor="middle">Dec</text>
+</svg>
+<figcaption>Monthly views per platform, October to December 2025, on the same scale. December (orange) is the first month after the switch to reels only.</figcaption>
+</figure>
+
 <p>One number worth being honest about: Instagram reached about 457K people in December but added only around 100 followers. Both are true. Reach says the content is being discovered. Followers say discovery isn't yet turning into subscribers. Knowing which number answers which question is half the job.</p>
 
 <h2>The unglamorous half: the website</h2>
 <p>Sending a growing audience to a site that falls over is a waste of the audience. In parallel we moved the site off the old PHP build to a React, Node, Express and MongoDB stack on AWS, with Cloudinary handling images and video. The crashes stopped, AdSense started working properly, analytics became trustworthy, and the mobile PageSpeed score went from 35 to 78. In a country where most news is read on 4G, that's the difference between a reader staying and leaving.</p>
+
+<figure class="chart">
+<svg viewBox="0 0 720 120" role="img" aria-label="Google PageSpeed mobile score: 35 before the rebuild, 78 after" xmlns="http://www.w3.org/2000/svg">
+<text x="0" y="35" class="axis">Before</text>
+<rect x="70" y="14" width="590" height="32" rx="4" class="track"/>
+<path d="M70.0,14.0 H272.5 Q276.5,14.0 276.5,18.0 V42.0 Q276.5,46.0 272.5,46.0 H70.0 Z" fill="#6f6a63"><title>Mobile PageSpeed before: 35 out of 100</title></path>
+<text x="286.5" y="35" class="val">35</text>
+<text x="0" y="85" class="axis">After</text>
+<rect x="70" y="64" width="590" height="32" rx="4" class="track"/>
+<path d="M70.0,64.0 H526.2 Q530.2,64.0 530.2,68.0 V92.0 Q530.2,96.0 526.2,96.0 H70.0 Z" fill="#ff751f"><title>Mobile PageSpeed after: 78 out of 100</title></path>
+<text x="540.2" y="85" class="val">78</text>
+</svg>
+<figcaption>Google PageSpeed mobile score out of 100, before and after the rebuild.</figcaption>
+</figure>
+
 
 <h2>What I took away</h2>
 <ul>
