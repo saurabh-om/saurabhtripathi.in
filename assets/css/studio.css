@@ -720,6 +720,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 .essay strong { color: var(--fg); }
 .essay figure { margin: 2em 0; }
 .essay figure img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); background: #fff; }
+.essay figure.narrow img { max-width: 360px; }
+.essay .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 2em 0; }
+.essay .duo figure { margin: 0; }
+@media (max-width: 600px) { .essay .duo { grid-template-columns: 1fr; } }
 .essay figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--muted); }
 .essay .cs-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 2em 0; border-top: 1px solid var(--line); }
 .essay .cs-stats > div { padding: 18px 20px 18px 0; border-bottom: 1px solid var(--line); }
