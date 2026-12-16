@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var GA_ID = 'G-XXXXXXXXXX'; // replace with real GA4 Measurement ID before launch
+  var GA_ID = 'G-K1F9JJ0139';
   var KEY = 'st_consent_v1';
 
   function loadGA() {
