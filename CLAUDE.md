@@ -28,4 +28,4 @@ Completed an AEO and GEO optimization pass on `main`:
 
 1. Push `main` to `origin` (`git push origin main`) to publish the updates to GitHub Pages.
 2. Optional: in `robots.txt`, add explicit `Allow: /` stanzas for `OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `PerplexityBot`, and `Google-Extended` (currently `User-agent: * Allow: /` already permits them).
-3. Replace the `G-XXXXXXXXXX` GA4 placeholder in `assets/js/cookie-banner.js` when ready for analytics.
+3. Done Dec 16, 2026: GA4 live (`G-K1F9JJ0139`, account "Saurabh Tripathi", loaded only after cookie consent). Search Console URL-prefix property `https://saurabhtripathi.in/` verified via `google13e538914708ca90.html` (never delete it), sitemap submitted, linked to GA4.
