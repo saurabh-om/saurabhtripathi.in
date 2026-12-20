@@ -150,6 +150,18 @@ Source: https://saurabhtripathi.in/work/seo-saas-18x-organic-growth.html
 On this account the gains built month by month over fifteen months of consistent work, with no sprints or big launches. Keeping a small monthly programme going without breaks, and planning openly for seasonality, is what let the results compound instead of resetting.
 Source: https://saurabhtripathi.in/work/seo-saas-18x-organic-growth.html
 
+### Can a WordPress site built with Divi score 100 on PageSpeed Insights?
+Yes. designmartarchitects.com runs on WordPress and Divi 5 and scores 100 in Performance, Accessibility, Best Practices and SEO, plus 2/2 for Agentic Browsing, on all 18 pages on mobile and desktop. The client edits in Divi, but visitors get a hand-written theme that loads none of Divi's scripts or styles.
+Source: https://saurabhtripathi.in/work/wordpress-pagespeed-100-design-mart.html
+
+### What held a fast WordPress site back from a perfect PageSpeed score?
+Mostly accessibility, not speed. A viewport tag added by Divi blocked pinch-zoom on every page, small gold text failed contrast, and a few lists and tabs had broken markup. Most pages were already in the 90s for Performance at launch.
+Source: https://saurabhtripathi.in/work/wordpress-pagespeed-100-design-mart.html
+
+### Does a PageSpeed score of 100 improve Google rankings?
+Not directly. PageSpeed's score is a lab test on a simulated device, while Google's ranking signals use real-visitor data and relevance matters far more. A fast, accessible site removes a handicap for people, search engines and AI assistants rather than earning a boost on its own.
+Source: https://saurabhtripathi.in/work/wordpress-pagespeed-100-design-mart.html
+
 ## Case studies
 
 ### Archeluxe: a logo that has to work on signage, swatches and steel
@@ -266,6 +278,19 @@ Summary: Truly Organik had three certified moringa products and distributors wai
 - Client: Truly Organik, organic wellness
 - Scope: Brand identity and packaging
 - Led by: Saurabh Tripathi, Opus Momentum
+
+### Taking a finished WordPress site to PageSpeed 100 without cutting a thing
+URL: https://saurabhtripathi.in/work/wordpress-pagespeed-100-design-mart.html
+Published: 2026-12-20 | Updated: 2026-12-20
+Summary: Opus Momentum designed and built designmartarchitects.com, a fully animated WordPress and Divi 5 site for a Bhopal architecture practice. A perfect score was never in scope. After launch we took all 18 pages to 100 in every PageSpeed category on mobile and desktop by fixing zoom, contrast, markup, fonts and images, without removing a single feature, animation or word.
+- Client: Design Mart, architects and engineers, Bhopal
+- Scope: Design, WordPress build, then PageSpeed 100 on all 18 pages
+- Led by: Saurabh Tripathi, Opus Momentum
+Key metrics:
+- PageSpeed runs at 100: 36 / 36
+- Pages, mobile and desktop: 18
+- Features removed: 0
+- Home hero photo on phones: 521 → 45 KB
 
 ## Building Momentum essays (full text)
 
