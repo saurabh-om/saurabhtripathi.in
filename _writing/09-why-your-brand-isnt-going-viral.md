@@ -1,6 +1,11 @@
 title: Why Your Brand Isn’t Going Viral (And What to Do About It)
 date: 2025-04-01
 source: https://www.linkedin.com/pulse/why-your-brand-isnt-going-viral-what-do-saurabh-tripathi-uitbf
+seo_title: Why Your Brand Isn't Going Viral and What to Do About It
+seo_description: Why most brands never go viral: chasing virality for its own sake, flat stories, playing it safe, ignoring platform nuances and broadcasting.
+tags: social-content
+related_work: common-indian-instagram-lab, hindi-news-network-social-and-website
+related_writing: why-your-social-media-management-doesnt-work, marketing-trends-i-hate-but-they-work
 ---
 Hey there,
 

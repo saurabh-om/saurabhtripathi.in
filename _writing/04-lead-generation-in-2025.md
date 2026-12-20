@@ -1,6 +1,15 @@
 title: This is How You Should Do Lead Generation in 2025
 date: 2025-02-12
 source: https://www.linkedin.com/pulse/how-you-should-do-lead-generation-2025-saurabh-tripathi-hznlf
+seo_title: Lead Generation That Actually Converts | Saurabh Tripathi
+seo_description: A practical guide to lead generation that converts: fewer channels, zero-party data, proof over promises and less friction, plus a 2026 update.
+dateModified: 2026-12-20
+tags: paid-leads, seo-growth
+related_work: dubai-business-setup-meta-ads, state-government-welfare-awareness-meta
+related_writing: does-facebook-matter-for-marketing-in-india, your-b2b-youtube-channel-is-a-parking-lot
+tldr: Lead generation that works is less about new tools and more about fundamentals: fewer platforms done well, content that respects attention, zero-party data collected with consent, proof instead of promises, and a funnel with as little friction as possible. Honesty and simplicity beat shiny tactics when buyers are skeptical and tracking data keeps shrinking.
+update_label: December 2026
+update: I wrote this in early 2025, and most of it held up. Two things mattered more than I expected. A lead form that pushes back on unserious prospects, plus CRM outcomes fed back to Meta so the algorithm learns what a good lead looks like, did more for lead quality than any new tool. You can see both at work in our [Dubai Meta ads case study](/work/dubai-business-setup-meta-ads.html), where 138 leads came in at AED 14.49 each. And more buyer research now happens before anyone fills a form, increasingly inside AI search answers, so clear pages that answer real questions in plain language matter more than ever.
 ---
 Hey there,
 

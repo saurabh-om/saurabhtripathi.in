@@ -1,6 +1,12 @@
 title: Your B2B client's YouTube channel is a parking lot
 date: 2026-05-12
 source: https://www.linkedin.com/pulse/your-b2b-clients-youtube-channel-parking-lot-saurabh-tripathi-aqwif
+seo_title: Your B2B YouTube Channel Is a Parking Lot | Saurabh Tripathi
+seo_description: Most B2B YouTube channels are brand billboards nobody searches. How to treat YouTube as search: 20 real buyer queries, one plain answer video each.
+tags: social-content, seo-growth
+related_work: common-indian-instagram-lab, hindi-news-network-social-and-website
+related_writing: lead-generation-in-2025, why-your-brand-isnt-going-viral
+tldr: Most B2B YouTube channels are used as brand billboards, but buyers use YouTube as a search engine during their own research. Instead of polished company videos, pick about 20 real buyer queries, make one plainly titled video per query with chapters and a useful description, and measure surface area on the right searches, not views.
 ---
 Most of the B2B clients I have worked with this year have a YouTube channel. Almost none of them are using it. They are decorating it. There is a difference, and the buyer behavior data from the last twelve months has made the gap embarrassing.
 

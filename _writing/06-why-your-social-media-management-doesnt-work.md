@@ -1,6 +1,11 @@
 title: Why Your Brand’s Social Media Management Doesn’t Work
 date: 2025-02-19
 source: https://www.linkedin.com/pulse/why-your-brands-social-media-management-doesnt-work-saurabh-tripathi-z4e7f
+seo_title: Why Your Social Media Management Doesn't Work
+seo_description: Posting consistently is not the same as managing social media well. The common pitfalls behind underwhelming brand accounts, and how to fix the strategy.
+tags: social-content
+related_work: common-indian-instagram-lab, hindi-news-network-social-and-website
+related_writing: why-your-brand-isnt-going-viral, your-b2b-youtube-channel-is-a-parking-lot
 ---
 Namaskar,
 

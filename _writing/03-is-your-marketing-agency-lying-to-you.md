@@ -1,6 +1,12 @@
 title: How to Spot If Your Marketing Agency Is Lying to You
 date: 2025-02-09
 source: https://www.linkedin.com/pulse/how-spot-your-marketing-agency-lying-you-saurabh-tripathi-4pyof
+seo_title: How to Spot If Your Marketing Agency Is Lying to You
+seo_description: Five red flags that your marketing agency is not being honest: quick-win promises, vanity metrics, vague tactics, stale strategy and secrecy, and fixes.
+tags: agency-ops, seo-growth
+related_work: seo-job-aggregator-page-3-to-page-1, dubai-business-setup-meta-ads
+related_writing: questions-to-ask-a-marketing-agency-before-hiring, what-the-previous-agency-did-not-deliver-means
+tldr: Five signs your agency is not being straight with you: promises of quick wins, reports full of vanity metrics, buzzwords with no method behind them, the same strategy for every problem, and no access to your own accounts. Ask for evidence and clear KPIs, verify numbers in your own analytics, and walk away if you get fluff instead of facts.
 ---
 Hey there,
 

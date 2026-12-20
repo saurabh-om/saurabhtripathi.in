@@ -1,6 +1,12 @@
 title: 7 Questions You Should Ask Any Marketing Agency Before You Hire Them
 date: 2025-04-05
 source: https://www.linkedin.com/pulse/7-questions-you-should-ask-any-marketing-agency-before-tripathi-h6fof
+seo_title: 7 Questions to Ask a Marketing Agency Before Hiring
+seo_description: Seven questions to ask any marketing agency before you hire them, covering KPIs, campaign walkthroughs, who runs your account, reporting and references.
+tags: agency-ops
+related_work: seo-job-aggregator-page-3-to-page-1, dubai-business-setup-meta-ads
+related_writing: is-your-marketing-agency-lying-to-you, why-some-brands-shouldnt-hire-a-marketing-agency
+tldr: Before hiring a marketing agency, ask seven questions: how they define and measure success, a recent campaign from start to finish, who handles your account, how they keep up with platform changes, their reporting schedule, how they scale budgets, and relevant case studies with references. Vague answers or vanity metrics are a red flag.
 ---
 Hey there,
 

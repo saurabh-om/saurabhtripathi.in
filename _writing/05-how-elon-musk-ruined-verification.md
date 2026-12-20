@@ -1,6 +1,11 @@
 title: How Elon Musk Ruined Verification on Social Media
 date: 2025-02-15
 source: https://www.linkedin.com/pulse/how-elon-musk-ruined-verification-social-media-saurabh-tripathi-pholf
+seo_title: How Elon Musk Ruined Verification on Social Media
+seo_description: How paid blue checkmarks changed what verification means on social media, why that hurts trust for brands, and how businesses can stay credible.
+tags: social-content
+related_work: seo-saas-18x-organic-growth, career-weaver-brand-and-website
+related_writing: why-your-social-media-management-doesnt-work, why-your-brand-isnt-going-viral
 ---
 Hey there,
 

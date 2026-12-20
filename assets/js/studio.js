@@ -1,4 +1,4 @@
-// studio.js: menu, header state, reveals, counters. No scroll listeners.
+// studio.js: menu, header state, reveals, counters, topic filters, fit check. No scroll listeners.
 (function () {
   'use strict';
 
@@ -86,5 +86,80 @@
       });
     }, { threshold: 0.6 });
     counts.forEach(function (el) { cio.observe(el); });
+  }
+  // --- Topic filter pills (work.html, writing.html) -------------------------
+  // Markup ships an empty .filters container; without JS the full list shows.
+  document.querySelectorAll('.filters[data-filter-target]').forEach(function (bar) {
+    var list = document.getElementById(bar.getAttribute('data-filter-target'));
+    if (!list) return;
+    var items = list.querySelectorAll('li[data-tags]');
+    var options = [['all', 'All']].concat(bar.getAttribute('data-filter-options').split('|').map(function (o) {
+      var i = o.indexOf(':');
+      return [o.slice(0, i), o.slice(i + 1)];
+    }));
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', bar.getAttribute('data-filter-label') || 'Filter');
+    var status = document.createElement('p');
+    status.className = 'filter-status';
+    status.setAttribute('aria-live', 'polite');
+    var buttons = options.map(function (o) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'pill';
+      b.textContent = o[1];
+      b.setAttribute('data-value', o[0]);
+      b.setAttribute('aria-pressed', o[0] === 'all' ? 'true' : 'false');
+      b.addEventListener('click', function () { apply(o[0]); });
+      bar.appendChild(b);
+      return b;
+    });
+    bar.appendChild(status);
+    function apply(value) {
+      var shown = 0;
+      items.forEach(function (li) {
+        var match = value === 'all' || (' ' + li.getAttribute('data-tags') + ' ').indexOf(' ' + value + ' ') > -1;
+        li.hidden = !match;
+        if (match) shown++;
+      });
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', b.getAttribute('data-value') === value ? 'true' : 'false');
+      });
+      status.textContent = value === 'all' ? '' : 'Showing ' + shown + ' of ' + items.length;
+    }
+  });
+
+  // --- Retainer and agency fit check (opus-momentum.html) ------------------
+  var fit = document.querySelector('[data-fitcheck]');
+  if (fit) {
+    fit.hidden = false;
+    var error = fit.querySelector('[data-fit-error]');
+    var resultBox = fit.querySelector('[data-fit-result]');
+    var names = ['traction', 'ready', 'horizon', 'owner', 'budget'];
+    fit.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = {};
+      var missing = names.some(function (n) {
+        var checked = fit.querySelector('input[name="fit-' + n + '"]:checked');
+        if (!checked) return true;
+        v[n] = parseInt(checked.value, 10);
+        return false;
+      });
+      error.hidden = !missing;
+      if (missing) return;
+      var score = names.reduce(function (sum, n) { return sum + v[n]; }, 0);
+      var result;
+      if (v.traction === 0 || v.budget === 0 || score <= 4) result = 'notfit';
+      else if (score >= 9 && names.every(function (n) { return v[n] >= 1; })) result = 'strong';
+      else result = 'foundation';
+      resultBox.querySelectorAll('[data-result]').forEach(function (el) {
+        el.hidden = el.getAttribute('data-result') !== result;
+      });
+      resultBox.classList.add('is-shown');
+      resultBox.focus({ preventScroll: true });
+      resultBox.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'fit_check_complete', { fit_result: result, fit_score: score });
+      }
+    });
   }
 })();

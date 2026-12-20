@@ -1,6 +1,11 @@
 title: Does Facebook Even Matter for Marketing in India?
 date: 2025-02-22
 source: https://www.linkedin.com/pulse/does-facebook-even-matter-marketing-india-saurabh-tripathi-ghsmf
+seo_title: Does Facebook Still Matter for Marketing in India?
+seo_description: Is Facebook still worth it for marketing in India? Its reach, where it works, the pitfalls to avoid, and when it deserves a place in your plan.
+tags: paid-leads, social-content
+related_work: dubai-business-setup-meta-ads, state-government-welfare-awareness-meta
+related_writing: lead-generation-in-2025, why-your-social-media-management-doesnt-work
 ---
 I get this question at least once a week: “Isn’t Facebook on its way out, especially in India?” With the rise of Instagram, YouTube, and TikTok (yes, even with its ban in India, short-video apps still dominate), you might think Facebook is outdated. But let’s look at the facts before making any snap judgments.
 

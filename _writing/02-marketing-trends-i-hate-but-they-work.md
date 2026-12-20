@@ -1,6 +1,11 @@
 title: 5 Marketing Trends I Hate (But They Just Work)
 date: 2025-02-05
 source: https://www.linkedin.com/pulse/5-marketing-trends-i-hate-just-work-saurabh-tripathi-xzzgf
+seo_title: 5 Marketing Trends I Hate (But They Work) | Saurabh Tripathi
+seo_description: Five marketing trends Saurabh Tripathi dislikes but cannot ignore: ephemeral content, clickbait, influencers, chatbots and retargeting, and why each works.
+tags: social-content, paid-leads
+related_work: seo-saas-18x-organic-growth, career-weaver-brand-and-website
+related_writing: why-your-brand-isnt-going-viral, why-your-social-media-management-doesnt-work
 ---
 Hey there,
 

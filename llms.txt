@@ -36,7 +36,8 @@
 - Solar AC manufacturer: 0 to 1,000 qualified leads/month via Meta ads
 - Fintech startup (SEO): 1K to 15K monthly clicks in 12 months
 - Job aggregator (SEO): Average Google position 26.1 to 8.8 in 6 months (12.2x search impressions)
-- US dental practice (Local SEO): 20 to 130 monthly appointment inquiries
+- Dubai business setup consultancy (Meta ads): 138 leads at AED 14.49 each, 48% lower cost per lead after a week-two rebuild
+- B2B SaaS (SEO): 18x monthly organic clicks (511 to 9,370), 91K+ search clicks, zero paid links
 - Public sector: ~50 MP Government departments managed, Election Commission campaigns, Ministry of Culture & MSME campaigns (including a Guinness World Record), and Swachh Survekshan 2020 campaigns
 
 ## Building Momentum Newsletter Issues
@@ -53,3 +54,8 @@
 - [How to Spot If Your Marketing Agency Is Lying to You](https://saurabhtripathi.in/writing/is-your-marketing-agency-lying-to-you.html) (2025-02-09)
 - [5 Marketing Trends I Hate (But They Just Work)](https://saurabhtripathi.in/writing/marketing-trends-i-hate-but-they-work.html) (2025-02-05)
 - [Let me try and prepare you for challenges you will face with scaling your digital marketing agency](https://saurabhtripathi.in/writing/scaling-a-digital-marketing-agency-in-india.html) (2025-02-02)
+
+## More
+
+- [Full reference for language models](https://saurabhtripathi.in/llms-full.txt): entity summary, verified results, services, every FAQ, case study summaries with metrics, and the full text of all Building Momentum essays.
+- [RSS feed](https://saurabhtripathi.in/feed.xml): Building Momentum essays.

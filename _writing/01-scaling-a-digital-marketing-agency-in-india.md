@@ -1,6 +1,11 @@
 title: Let me try and prepare you for challenges you will face with scaling your digital marketing agency
 date: 2025-02-02
 source: https://www.linkedin.com/pulse/let-me-try-prepare-you-challenges-face-scaling-your-digital-tripathi-oto7c
+seo_title: Scaling a Digital Marketing Agency in India: Hard Lessons
+seo_description: Lessons from scaling a digital marketing agency in India: hiring for potential, budgets that balloon, tools that cannot fix process, and odd clients.
+tags: agency-ops
+related_work: seo-saas-18x-organic-growth, career-weaver-brand-and-website
+related_writing: questions-to-ask-a-marketing-agency-before-hiring, what-the-previous-agency-did-not-deliver-means
 ---
 Hey There [general kenobi]
 

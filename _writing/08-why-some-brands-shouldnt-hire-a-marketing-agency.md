@@ -1,6 +1,12 @@
 title: Why Some Brands Shouldn’t Hire a Marketing Agency (Even If I Run One)
 date: 2025-03-28
 source: https://www.linkedin.com/pulse/why-some-brands-shouldnt-hire-marketing-agency-even-i-tripathi-kcvvf
+seo_title: Why Some Brands Shouldn't Hire a Marketing Agency
+seo_description: Five situations where a brand should not hire a marketing agency yet, from tiny budgets and micromanagement to constant pivots, and what to do instead.
+tags: agency-ops
+related_work: seo-job-aggregator-page-3-to-page-1, dubai-business-setup-meta-ads
+related_writing: questions-to-ask-a-marketing-agency-before-hiring, is-your-marketing-agency-lying-to-you
+tldr: Not every brand should hire a marketing agency. Hold off if your budget cannot fund media as well as fees, if you need to approve every comma, if you have not defined your brand and audience, if your product pivots every few weeks, or if you plan to hand over the work and disappear. Fix those first.
 ---
 Hey there,
 

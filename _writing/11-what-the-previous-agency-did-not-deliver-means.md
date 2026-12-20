@@ -1,6 +1,12 @@
 title: What "the previous agency did not deliver" really means
 date: 2026-05-09
 source: https://www.linkedin.com/pulse/what-previous-agency-did-deliver-really-means-saurabh-tripathi-qu3ne
+seo_title: What "The Previous Agency Did Not Deliver" Really Means
+seo_description: Why clients say the previous agency did not deliver even when the work was fine, and how plain monthly visibility keeps an agency relationship alive.
+tags: agency-ops
+related_work: dubai-business-setup-meta-ads, seo-job-aggregator-page-3-to-page-1
+related_writing: is-your-marketing-agency-lying-to-you, questions-to-ask-a-marketing-agency-before-hiring
+tldr: When a client says the previous agency did not deliver, the work was usually acceptable. What failed was visibility: reports full of reach and impressions that the client could not explain to their leadership. The fix is not more dashboards but a plain monthly account of what changed, what it means for the business, and what comes next.
 ---
 Most prospects who land on a call with me this year arrived with some version of the same opening line. The previous agency did not deliver. The previous agency did not communicate. The previous agency was not strategic. I have heard it enough times that I have stopped reacting to it.
 
