@@ -114,6 +114,18 @@ Source: https://saurabhtripathi.in/work.html
 Opus Momentum Digital LLP is built around ongoing monthly retainers rather than one-off projects, with Saurabh directly involved on every account. Scope is agreed after a 30-minute discovery call, based on the goals, channels and budget involved.
 Source: https://saurabhtripathi.in/work.html
 
+### Can a slow Divi website be made fast without rebuilding it?
+Often, yes. Opus Momentum's site stayed on WordPress and Divi, with no page rebuilt. A custom plugin trims each finished page before it reaches the visitor, and the homepage went from 67 to between 99 and 100 for speed on a phone. If the design or the content is the real problem, a redesign is still the right answer.
+Source: https://saurabhtripathi.in/work/divi-website-speed-67-to-100.html
+
+### Do tracking scripts cause a low PageSpeed score?
+Not in this case, on Google's standard phone test. Blocking every tracker removed about 550 KB from the old homepage but left its score where it was. On a much slower simulated phone the trackers cost roughly 15 points, and the page itself cost about twice as much.
+Source: https://saurabhtripathi.in/work/divi-website-speed-67-to-100.html
+
+### Does a PageSpeed score of 100 mean a website has no problems?
+No. During this project a page scored 100 while every icon on it was upside down, and a missing image gallery went unnoticed by the score too. It is a lab test of speed and basic quality. Someone still has to compare the pages by eye.
+Source: https://saurabhtripathi.in/work/divi-website-speed-67-to-100.html
+
 ### How can Meta lead ads deliver better quality leads?
 Stop treating a submitted form as the only signal of success. On this account we led with an honest message instead of a price, used a founder-led creative, filtered with a qualifier form and fed CRM outcomes back to Meta. Leads averaged AED 14.49, and cost per lead fell 48% after the week-two rebuild.
 Source: https://saurabhtripathi.in/work/dubai-business-setup-meta-ads.html
@@ -192,6 +204,19 @@ Key metrics:
 - Engagement rate: 5.01%
 - Average daily reach: 22.1K
 - Shares: 40.7K
+
+### We sell websites, and our own homepage scored 67 for speed
+URL: https://saurabhtripathi.in/work/divi-website-speed-67-to-100.html
+Published: 2026-12-25 | Updated: 2026-12-25
+Summary: Opus Momentum's own WordPress and Divi homepage scored 67 for speed on a phone in December 2026. Instead of redesigning it, we wrote a plugin that trims each finished page before it is sent. Live runs on Google now give 99 to 100, main content appears in 1.5 seconds instead of 8.4, and 129 pages use the fast version.
+- Client: Opus Momentum, our own website
+- Scope: WordPress and Divi speed work, 129 pages
+- Led by: Saurabh Tripathi, Opus Momentum
+Key metrics:
+- Homepage speed score, phone: 67 → 100
+- Main content appears: 8.4 → 1.5 s
+- Pages moved to the fast version: 129
+- Pages rebuilt: 0
 
 ### Selling on honesty in an ad category that sells on price
 URL: https://saurabhtripathi.in/work/dubai-business-setup-meta-ads.html
