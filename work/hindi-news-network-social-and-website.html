@@ -25,114 +25,58 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon/favicon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-touch-icon.png" />
-  <meta name="theme-color" content="#0e0e0e" />
-  <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/css/studio.css" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="alternate" type="application/rss+xml" title="Saurabh Tripathi - Building Momentum" href="/feed.xml" />
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+  <link rel="stylesheet" href="/assets/css/reading.css" />
   <script>document.documentElement.classList.add('js')</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "What a Hindi news network taught me about killing my own plan", "description": "How changing one decision took a Bhopal Hindi news network from 525K views across two months to 1.2M+ in one, plus the website rebuild that doubled its mobile speed score.", "url": "https://saurabhtripathi.in/work/hindi-news-network-social-and-website.html", "mainEntityOfPage": "https://saurabhtripathi.in/work/hindi-news-network-social-and-website.html", "datePublished": "2026-12-10", "dateModified": "2026-12-20", "inLanguage": "en-IN", "image": ["https://saurabhtripathi.in/assets/img/og/og-image.png"], "author": {"@id": "https://saurabhtripathi.in/#person"}, "publisher": {"@id": "https://saurabhtripathi.in/#person"}, "about": [{"@type": "Thing", "name": "Social Media Marketing"}, {"@type": "Thing", "name": "Short-form Video"}, {"@type": "Thing", "name": "Website Development"}, {"@type": "Thing", "name": "News Media"}], "mentions": {"@id": "https://opusmomentum.com/#organization"}, "isBasedOn": "https://opusmomentum.com/our-work-with-a-news-organization/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://saurabhtripathi.in/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://saurabhtripathi.in/work.html"}, {"@type": "ListItem", "position": 3, "name": "What a Hindi news network taught me about killing my own plan", "item": "https://saurabhtripathi.in/work/hindi-news-network-social-and-website.html"}]}]}</script>
 </head>
 <body>
-  <!-- Phosphor icons (regular) -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <symbol id="i-arrow-ur" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol>
-      <symbol id="i-arrow-ul" viewBox="0 0 256 256" fill="currentColor"><path d="M197.66,69.66,83.31,184H168a8,8,0,0,1,0,16H64a8,8,0,0,1-8-8V88a8,8,0,0,1,16,0v84.69L186.34,58.34a8,8,0,0,1,11.32,11.32Z"/></symbol>
-      <symbol id="i-pin" viewBox="0 0 256 256" fill="currentColor"><path d="M128,16a88.1,88.1,0,0,0-88,88c0,75.3,80,132.17,83.41,134.55a8,8,0,0,0,9.18,0C136,236.17,216,179.3,216,104A88.1,88.1,0,0,0,128,16Zm0,206.8C109.74,209.85,56,166.2,56,104a72,72,0,0,1,144,0C200,166.2,146.26,209.85,128,222.8ZM128,72a32,32,0,1,0,32,32A32,32,0,0,0,128,72Zm0,48a16,16,0,1,1,16-16A16,16,0,0,1,128,120Z"/></symbol>
-      <symbol id="i-linkedin" viewBox="0 0 256 256" fill="currentColor"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></symbol>
-      <symbol id="i-mail" viewBox="0 0 256 256" fill="currentColor"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM98.71,128,40,181.81V74.19Zm11.84,10.85,12,11.05a8,8,0,0,0,10.82,0l12-11.05,58,53.15H52.57ZM157.29,128,216,74.18V181.82ZM208,64,128,137.35,48,64Z"/></symbol>
-      <symbol id="i-phone" viewBox="0 0 256 256" fill="currentColor"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></symbol>
-      <symbol id="i-newspaper" viewBox="0 0 256 256" fill="currentColor"><path d="M224,56H48A16,16,0,0,0,32,72V192a24,24,0,0,0,24,24H216a24,24,0,0,0,24-24V72A16,16,0,0,0,224,56ZM56,200a8,8,0,0,1-8-8V72H224V192a8,8,0,0,1-8,8ZM80,104a8,8,0,0,1,8-8H184a8,8,0,0,1,0,16H88A8,8,0,0,1,80,104Zm0,32a8,8,0,0,1,8-8H184a8,8,0,0,1,0,16H88A8,8,0,0,1,80,136Zm0,32a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H88A8,8,0,0,1,80,168Z"/></symbol>
-      <symbol id="i-clock" viewBox="0 0 256 256" fill="currentColor"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol>
-    </defs>
-  </svg>
+<a class="skip" href="#main">Skip to content</a>
+<div class="frame" aria-hidden="true"></div>
+<header class="nav"><div class="wrap">
+<a class="brand" href="/" aria-label="Saurabh Tripathi, home"><img src="/assets/img/logo/wordmark.png" alt="Saurabh Tripathi" width="480" height="122"><img class="lt" src="/assets/img/logo/wordmark-light.png" alt="" width="480" height="122"></a>
+<nav class="links" id="menu" aria-label="Primary"><a href="/about.html">About</a><a aria-current="page" href="/work.html">Work</a><a href="/opus-momentum.html">Opus Momentum</a><a href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a class="btn" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener"><span data-t="Book a call">Book a call</span></a></nav>
+<a class="btn s" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener"><span data-t="Book a call">Book a call</span></a>
+<button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</div></header>
+<main id="main">
+<section class="top"><canvas class="air" aria-hidden="true"></canvas><div class="wrap"><div class="mid"><p class="back rv"><a href="/work.html">Work</a> Hindi news case study</p><h1 class="ln">What a Hindi news network taught me about killing my own plan</h1><p class="t rv" style="--d:.25s">A Bhopal Hindi news network had a TV newsroom but dormant social accounts and a website that crashed daily. Our first mixed-format plan underperformed, so in December we switched to five reels a day and rebuilt the site on a modern stack. Views passed 1.2M that month, Facebook views rose 343%, and mobile PageSpeed went from 35 to 78.</p></div>
+<div class="cover c-hindi-news-network-social-and-website rv" style="--d:.35s"><canvas data-seed="36" aria-hidden="true"></canvas><div class="sc dly" data-s="0" data-go><p class="hd"><b class="cv">525K</b><span class="cpt">views in October and November combined</span></p><div class="bd"><div class="tl t0"><div><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4l10 6-10 6z"/></svg><u></u><u></u></div><p><span>Static post</span><span>Reel</span></p></div><div class="tl t1"><div><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4l10 6-10 6z"/></svg><u></u><u></u></div><p><span>Reel</span><span>Reel</span></p></div><div class="tl t2"><div><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4l10 6-10 6z"/></svg><u></u><u></u></div><p><span>Reel</span><span>Reel</span></p></div><div class="tl t3"><div><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4l10 6-10 6z"/></svg><u></u><u></u></div><p><span>Reel</span><span>Reel</span></p></div><div class="tl t4"><div><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4l10 6-10 6z"/></svg><u></u><u></u></div><p><span>Long video</span><span>Reel</span></p></div></div><div class="chips" role="group" aria-label="Choose a plan"><button type="button" aria-pressed="true" data-n="525K" data-l="views in October and November combined">The first plan</button><button type="button" aria-pressed="false" data-n="1.2M+" data-l="views in December alone">Reels only</button></div></div></div>
+<dl class="facts"><div><dt>Client</dt><dd>Hindi news network, Bhopal</dd></div><div><dt>Scope</dt><dd>Oct 2025 to Mar 2026</dd></div><div><dt>Led by</dt><dd>Saurabh Tripathi, <a href="https://opusmomentum.com/" target="_blank" rel="noopener">Opus Momentum</a></dd></div></dl></div></section>
+<section class="sec"><div class="wrap"><dl class="stat"><div><dt>Views in December 2025</dt><dd class="fig"><span data-roll>1.2M+</span></dd></div><div><dt>Facebook views, Nov → Dec</dt><dd class="fig"><span data-roll>+343%</span></dd></div><div><dt>Instagram views, Nov → Dec</dt><dd class="fig"><span data-roll>+117%</span></dd></div><div><dt>Mobile PageSpeed</dt><dd class="fig"><em>35</em><s>→</s><span data-roll>78</span></dd></div></dl></div></section>
+<section class="sec pad"><div class="wrap story"><nav class="ix" aria-label="In this case study"><ol><li><a href="#s1">Where it started</a></li><li><a href="#s2">The first plan</a></li><li><a href="#s3">What one decision did</a></li><li><a href="#s4">The website</a></li><li><a href="#s5">What I took away</a></li></ol></nav><article class="es2">
+<p class="first-para">This network had everything a digital news brand needs: a TV channel, a trained newsroom, years of credibility. What it didn’t have was a social presence that matched. Our first plan for fixing that was sensible, well researched and not good enough. Admitting that two months in is the reason this case study exists.</p>
 
-  <a class="skip-link" href="#main">Skip to content</a>
-  <span data-header-sentinel style="position:absolute;top:0;left:0;width:1px;height:24px" aria-hidden="true"></span>
 
-  <header class="site-header">
-    <nav class="nav wrap" aria-label="Primary">
-      <a class="nav-brand" href="/" aria-label="Saurabh Tripathi, home">
-        <img src="/assets/img/logo/wordmark-light.png" alt="Saurabh Tripathi" width="480" height="122" />
-      </a>
-      <ul class="nav-links">
-        <li><a href="/about.html">About</a></li>
-        <li><a href="/work.html" aria-current="page">Work</a></li>
-        <li><a href="/opus-momentum.html">Opus Momentum</a></li>
-        <li><a href="/writing.html">Writing</a></li>
-        <li><a href="/contact.html">Contact</a></li>
-        <li><a class="btn btn-sm" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener">Book a call <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></li>
-      </ul>
-      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
-    </nav>
-  </header>
-  <div class="mobile-menu" id="mobile-menu">
-    <a href="/about.html">About</a>
-    <a href="/work.html" aria-current="page">Work</a>
-    <a href="/opus-momentum.html">Opus Momentum</a>
-    <a href="/writing.html">Writing</a>
-    <a href="/contact.html">Contact</a>
-    <a class="btn" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener">Book a call <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-  </div>
 
-  <main id="main">
-
-    <section class="page-hero essay-hero">
-      <div class="wrap" data-reveal>
-        <div class="hero-meta label">
-          <span><a href="/work.html">Work</a> · Case study · Social · Website · Hindi news</span>
-        </div>
-        <h1 class="display rise">What a Hindi news network taught me about killing my own plan</h1>
-        <dl class="facts three rise" style="--d:200ms">
-          <div><dt>Client</dt><dd>Hindi news network, Bhopal</dd></div>
-          <div><dt>Scope</dt><dd>Oct 2025 to Mar 2026</dd></div>
-          <div><dt>Led by</dt><dd>Saurabh Tripathi, <a href="https://opusmomentum.com/" target="_blank" rel="noopener">Opus Momentum</a></dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="section" style="border-top:0;padding-top:0">
-      <div class="wrap">
-        <aside class="tldr" aria-label="Summary">
-          <p class="label">Summary</p>
-          <p>A Bhopal Hindi news network had a TV newsroom but dormant social accounts and a website that crashed daily. Our first mixed-format plan underperformed, so in December we switched to five reels a day and rebuilt the site on a modern stack. Views passed 1.2M that month, Facebook views rose 343%, and mobile PageSpeed went from 35 to 78.</p>
-        </aside>
-        <article class="essay">
-<p class="first-para">This network had everything a digital news brand needs: a TV channel, a trained newsroom, years of credibility. What it didn't have was a social presence that matched. Our first plan for fixing that was sensible, well researched and not good enough. Admitting that two months in is the reason this case study exists.</p>
-
-<dl class="cs-stats">
-  <div><dt>Views in December 2025</dt><dd>1.2M+</dd></div>
-  <div><dt>Facebook views, Nov → Dec</dt><dd>+343%</dd></div>
-  <div><dt>Instagram views, Nov → Dec</dt><dd>+117%</dd></div>
-  <div><dt>Mobile PageSpeed</dt><dd>35 → 78</dd></div>
-</dl>
-
-<h2>Where it started</h2>
-<p>Four platforms, mostly dormant. Facebook had a large inherited following of about 122K but engagement around 4%. Instagram had 35 followers. YouTube had about 60K subscribers and a plateau. X wasn't being used at all, which for Indian political and breaking news is a real miss. Underneath it, the website ran on an old PHP build that crashed several times a day under normal news traffic.</p>
+<h2 id="s1">Where it started</h2>
+<p>Four platforms, mostly dormant. Facebook had a large inherited following of about 122K but engagement around 4%. Instagram had 35 followers. YouTube had about 60K subscribers and a plateau. X wasn’t being used at all, which for Indian political and breaking news is a real miss. Underneath it, the website ran on an old PHP build that crashed several times a day under normal news traffic.</p>
 <p>The brief was to rebuild all four platforms organically, with no paid push, and modernise the site at the same time.</p>
 
-<h2>The first plan, and why we dropped it</h2>
+<h2 id="s2">The first plan, and why we dropped it</h2>
 <p>In October we launched what peer channels were doing: every day, on every platform, one static post, three reels and one long-form video. A balanced mix, consistent publishing everywhere. I believed in it.</p>
 <p>By November the data said otherwise. Facebook views fell from about 196K to 131K and engagement nearly halved. Instagram views rose a little but engagement collapsed from 10% to 1.3%. Only YouTube was climbing. Looking closer, three things were obvious:</p>
-<ul>
+<ul class="pl">
   <li>Static posts dragged engagement down wherever they appeared.</li>
-  <li>Long-form only worked on YouTube. On Facebook and Instagram, the effort wasn't paying back.</li>
+  <li>Long-form only worked on YouTube. On Facebook and Instagram, the effort wasn’t paying back.</li>
   <li>Reels were the best performer on every platform, every week.</li>
 </ul>
 <p>So in December we cut everything else and went to five reels a day. Same brand, same team, same effort.</p>
 
-<h2>What one decision did</h2>
-<p>December came in at more than 1.2 million views across platforms, against about 525K for October and November combined. Facebook went from 131K to 581K. Instagram from 209K to 457K. YouTube kept climbing to 94K. X went from dormant to active. And it wasn't a one-month spike: reach held and kept compounding through January to March.</p>
+<h2 id="s3">What one decision did</h2>
+<p>December came in at more than 1.2 million views across platforms, against about 525K for October and November combined. Facebook went from 131K to 581K. Instagram from 209K to 457K. YouTube kept climbing to 94K. X went from dormant to active. And it wasn’t a one-month spike: reach held and kept compounding through January to March.</p>
 
-<figure class="chart">
+<figure class="rv chart">
 <svg viewBox="0 0 720 290" role="img" aria-label="Monthly views by platform. Facebook 196K, 131K, 581K. Instagram 194K, 210K, 457K. YouTube 53K, 74K, 94K for October, November, December 2025" xmlns="http://www.w3.org/2000/svg">
 <text x="0" y="18" class="ttl">Facebook</text>
 <line x1="0" x2="220" y1="250" y2="250" class="grid"/>
-<path d="M10.7,250.0 V185.4 Q10.7,181.4 14.7,181.4 H58.7 Q62.7,181.4 62.7,185.4 V250.0 Z" fill="#6f6a63"><title>Facebook, Oct 2025: 196K views</title></path>
+<path d="M10.7,250.0 V185.4 Q10.7,181.4 14.7,181.4 H58.7 Q62.7,181.4 62.7,185.4 V250.0 Z" fill="#cdc3b9"><title>Facebook, Oct 2025: 196K views</title></path>
 <text x="36.7" y="173.4" class="val" text-anchor="middle">196K</text>
 <text x="36.7" y="270" class="axis" text-anchor="middle">Oct</text>
-<path d="M84.0,250.0 V208.1 Q84.0,204.1 88.0,204.1 H132.0 Q136.0,204.1 136.0,208.1 V250.0 Z" fill="#6f6a63"><title>Facebook, Nov 2025: 131K views</title></path>
+<path d="M84.0,250.0 V208.1 Q84.0,204.1 88.0,204.1 H132.0 Q136.0,204.1 136.0,208.1 V250.0 Z" fill="#cdc3b9"><title>Facebook, Nov 2025: 131K views</title></path>
 <text x="110.0" y="196.1" class="val" text-anchor="middle">131K</text>
 <text x="110.0" y="270" class="axis" text-anchor="middle">Nov</text>
 <path d="M157.3,250.0 V50.6 Q157.3,46.6 161.3,46.6 H205.3 Q209.3,46.6 209.3,50.6 V250.0 Z" fill="#ff751f"><title>Facebook, Dec 2025: 581K views</title></path>
@@ -140,10 +84,10 @@
 <text x="183.3" y="270" class="axis" text-anchor="middle">Dec</text>
 <text x="250" y="18" class="ttl">Instagram</text>
 <line x1="250" x2="470" y1="250" y2="250" class="grid"/>
-<path d="M260.7,250.0 V186.0 Q260.7,182.0 264.7,182.0 H308.7 Q312.7,182.0 312.7,186.0 V250.0 Z" fill="#6f6a63"><title>Instagram, Oct 2025: 194K views</title></path>
+<path d="M260.7,250.0 V186.0 Q260.7,182.0 264.7,182.0 H308.7 Q312.7,182.0 312.7,186.0 V250.0 Z" fill="#cdc3b9"><title>Instagram, Oct 2025: 194K views</title></path>
 <text x="286.7" y="174.0" class="val" text-anchor="middle">194K</text>
 <text x="286.7" y="270" class="axis" text-anchor="middle">Oct</text>
-<path d="M334.0,250.0 V180.6 Q334.0,176.6 338.0,176.6 H382.0 Q386.0,176.6 386.0,180.6 V250.0 Z" fill="#6f6a63"><title>Instagram, Nov 2025: 210K views</title></path>
+<path d="M334.0,250.0 V180.6 Q334.0,176.6 338.0,176.6 H382.0 Q386.0,176.6 386.0,180.6 V250.0 Z" fill="#cdc3b9"><title>Instagram, Nov 2025: 210K views</title></path>
 <text x="360.0" y="168.6" class="val" text-anchor="middle">210K</text>
 <text x="360.0" y="270" class="axis" text-anchor="middle">Nov</text>
 <path d="M407.3,250.0 V94.1 Q407.3,90.1 411.3,90.1 H455.3 Q459.3,90.1 459.3,94.1 V250.0 Z" fill="#ff751f"><title>Instagram, Dec 2025: 457K views</title></path>
@@ -151,10 +95,10 @@
 <text x="433.3" y="270" class="axis" text-anchor="middle">Dec</text>
 <text x="500" y="18" class="ttl">YouTube</text>
 <line x1="500" x2="720" y1="250" y2="250" class="grid"/>
-<path d="M510.7,250.0 V235.5 Q510.7,231.5 514.7,231.5 H558.7 Q562.7,231.5 562.7,235.5 V250.0 Z" fill="#6f6a63"><title>YouTube, Oct 2025: 53K views</title></path>
+<path d="M510.7,250.0 V235.5 Q510.7,231.5 514.7,231.5 H558.7 Q562.7,231.5 562.7,235.5 V250.0 Z" fill="#cdc3b9"><title>YouTube, Oct 2025: 53K views</title></path>
 <text x="536.7" y="223.5" class="val" text-anchor="middle">53K</text>
 <text x="536.7" y="270" class="axis" text-anchor="middle">Oct</text>
-<path d="M584.0,250.0 V228.0 Q584.0,224.0 588.0,224.0 H632.0 Q636.0,224.0 636.0,228.0 V250.0 Z" fill="#6f6a63"><title>YouTube, Nov 2025: 74K views</title></path>
+<path d="M584.0,250.0 V228.0 Q584.0,224.0 588.0,224.0 H632.0 Q636.0,224.0 636.0,228.0 V250.0 Z" fill="#cdc3b9"><title>YouTube, Nov 2025: 74K views</title></path>
 <text x="610.0" y="216.0" class="val" text-anchor="middle">74K</text>
 <text x="610.0" y="270" class="axis" text-anchor="middle">Nov</text>
 <path d="M657.3,250.0 V220.9 Q657.3,216.9 661.3,216.9 H705.3 Q709.3,216.9 709.3,220.9 V250.0 Z" fill="#ff751f"><title>YouTube, Dec 2025: 94K views</title></path>
@@ -164,16 +108,16 @@
 <figcaption>Monthly views per platform, October to December 2025, on the same scale. December (orange) is the first month after the switch to reels only.</figcaption>
 </figure>
 
-<p>One number worth being honest about: Instagram reached about 457K people in December but added only around 100 followers. Both are true. Reach says the content is being discovered. Followers say discovery isn't yet turning into subscribers. Knowing which number answers which question is half the job.</p>
+<p>One number worth being honest about: Instagram reached about 457K people in December but added only around 100 followers. Both are true. Reach says the content is being discovered. Followers say discovery isn’t yet turning into subscribers. Knowing which number answers which question is half the job.</p>
 
-<h2>The unglamorous half: the website</h2>
-<p>Sending a growing audience to a site that falls over is a waste of the audience. In parallel we moved the site off the old PHP build to a React, Node, Express and MongoDB stack on AWS, with Cloudinary handling images and video. The crashes stopped, AdSense started working properly, analytics became trustworthy, and the mobile PageSpeed score went from 35 to 78. In a country where most news is read on 4G, that's the difference between a reader staying and leaving.</p>
+<h2 id="s4">The unglamorous half: the website</h2>
+<p>Sending a growing audience to a site that falls over is a waste of the audience. In parallel we moved the site off the old PHP build to a React, Node, Express and MongoDB stack on AWS, with Cloudinary handling images and video. The crashes stopped, AdSense started working properly, analytics became trustworthy, and the mobile PageSpeed score went from 35 to 78. In a country where most news is read on 4G, that’s the difference between a reader staying and leaving.</p>
 
-<figure class="chart">
+<figure class="rv chart">
 <svg viewBox="0 0 720 120" role="img" aria-label="Google PageSpeed mobile score: 35 before the rebuild, 78 after" xmlns="http://www.w3.org/2000/svg">
 <text x="0" y="35" class="axis">Before</text>
 <rect x="70" y="14" width="590" height="32" rx="4" class="track"/>
-<path d="M70.0,14.0 H272.5 Q276.5,14.0 276.5,18.0 V42.0 Q276.5,46.0 272.5,46.0 H70.0 Z" fill="#6f6a63"><title>Mobile PageSpeed before: 35 out of 100</title></path>
+<path d="M70.0,14.0 H272.5 Q276.5,14.0 276.5,18.0 V42.0 Q276.5,46.0 272.5,46.0 H70.0 Z" fill="#cdc3b9"><title>Mobile PageSpeed before: 35 out of 100</title></path>
 <text x="286.5" y="35" class="val">35</text>
 <text x="0" y="85" class="axis">After</text>
 <rect x="70" y="64" width="590" height="32" rx="4" class="track"/>
@@ -184,96 +128,26 @@
 </figure>
 
 
-<h2>What I took away</h2>
-<ul>
+<h2 id="s5">What I took away</h2>
+<ul class="take">
   <li>Treat your first plan as a hypothesis. Commitment bias keeps a lot of agencies running a plan the data has already rejected.</li>
-  <li>On today's feeds, doing one format well beats covering every format.</li>
+  <li>On today’s feeds, doing one format well beats covering every format.</li>
   <li>Thumbnails, captions and posting times are editorial decisions, not admin.</li>
   <li>Audience growth without solid infrastructure eventually hits a ceiling.</li>
 </ul>
-        </article>
+        <p class="also"><a class="more" href="https://opusmomentum.com/our-work-with-a-news-organization/" target="_blank" rel="noopener">Read the full write-up <svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="more" href="/opus-momentum.html">Delivered by Opus Momentum <svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></p></article></div></section>
 
-        <section class="related" aria-labelledby="related-h">
-          <h2 id="related-h">Related writing</h2>
-          <ul>
-            <li><a href="/writing/why-your-brand-isnt-going-viral.html"><span>Essay · Issue 09</span><strong>Why Your Brand Isn’t Going Viral (And What to Do About It)</strong></a></li>
-            <li><a href="/writing/does-facebook-matter-for-marketing-in-india.html"><span>Essay · Issue 07</span><strong>Does Facebook Even Matter for Marketing in India?</strong></a></li>
-          </ul>
-          <p class="related-note">This work was delivered by <a href="/opus-momentum.html">Opus Momentum</a>, the agency I founded. See who it is for and how it works.</p>
-        </section>
-
-        <aside class="origin">
-          <p>This project was delivered by <strong>Opus Momentum</strong>, the agency I founded. The detailed case study lives on the agency site.</p>
-          <div class="acts">
-            <a class="btn" href="https://opusmomentum.com/our-work-with-a-news-organization/" target="_blank" rel="noopener">Read the full case study <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-            <a class="link-arrow" href="/work.html">More of my work <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-          </div>
-        </aside>
-
-        <nav class="issue-nav" aria-label="More case studies">
-          <a class="prev" href="/work/seo-saas-18x-organic-growth.html"><span>Previous case study</span><strong>18× organic growth without buying a single backlink</strong></a>
-          <a class="next" href="/work/common-indian-instagram-lab.html"><span>Next case study</span><strong>Why I tested our Instagram method on my own page before selling it</strong></a>
-        </nav>
-      </div>
-    </section>
-
-    <section class="closing" aria-labelledby="closing-h">
-      <div class="wrap" data-reveal>
-        <h2 id="closing-h" class="display sm rise">Brand bigger than its <span class="hl">feed?</span></h2>
-        <p class="lede rise">Thirty minutes, direct with Saurabh. No slides, no sales pitch.</p>
-        <div class="closing-row rise">
-          <a class="btn" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener">Book a 30-min call <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-          <span class="label">Thirty minutes · Direct with Saurabh · No slides</span>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div class="footer-statement">
-          <p class="s">Make work that <em>compounds.</em></p>
-          <span class="sig">A note from Saurabh</span>
-          <p class="bio">Digital marketer and founder of Opus Momentum. Based in Bhopal, working with clients across India, the US, Canada, and Australia.</p>
-        </div>
-        <div class="footer-col">
-          <span class="h">Site</span>
-          <ul>
-            <li><a href="/about.html">About</a></li>
-            <li><a href="/work.html">Work</a></li>
-            <li><a href="/opus-momentum.html">Opus Momentum</a></li>
-            <li><a href="/writing.html">Writing</a></li>
-            <li><a href="/contact.html">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-col contact">
-          <span class="h">Contact</span>
-          <ul>
-            <li><a href="mailto:saurabh@opusmomentum.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>saurabh@opusmomentum.com</a></li>
-            <li><a href="mailto:contact@saurabhtripathi.in"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>contact@saurabhtripathi.in</a></li>
-            <li><a href="tel:+919238175836"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>+91 92381 75836</a></li>
-            <li><span class="meta"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bhopal · IST (UTC+5:30)</span></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <span class="h">Elsewhere</span>
-          <ul>
-            <li><a href="https://www.linkedin.com/in/saurabhtripathionline/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
-            <li><a href="https://www.linkedin.com/newsletters/building-momentum-7291532655647436800/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-newspaper"/></svg>Building Momentum</a></li>
-            <li><a href="https://opusmomentum.com" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg>opusmomentum.com</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="colophon">
-        <span>&copy; 2026 Saurabh Tripathi · Opus Momentum Digital LLP</span>
-        <span>Website by <a href="https://opusmomentum.com" target="_blank" rel="noopener">opusmomentum.com</a> · <a href="/privacy.html">Privacy</a></span>
-      </div>
-    </div>
-  </footer>
-
-  <script defer src="/assets/js/studio.js"></script>
-  <script defer src="/assets/js/cookie-banner.js"></script>
+<section class="sec pad"><div class="wrap wr"><h2 class="h2 ln">Related writing</h2><ul class="es"><li><a href="/writing/why-your-brand-isnt-going-viral.html"><time class="sm">Essay · Issue 09</time><h3 class="h3">Why Your Brand Isn’t Going Viral (And What to Do About It)</h3><svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></li><li><a href="/writing/does-facebook-matter-for-marketing-in-india.html"><time class="sm">Essay · Issue 07</time><h3 class="h3">Does Facebook Even Matter for Marketing in India?</h3><svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></li></ul></div></section>
+<section class="sec pad"><div class="wrap"><a class="next" href="/work/common-indian-instagram-lab.html"><canvas aria-hidden="true"></canvas><div><span>Next case study</span><h2>Why I tested our Instagram method on my own page before selling it</h2></div><svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div></section>
+<div class="read" aria-hidden="true"></div>
+</main>
+<footer class="foot sec"><canvas aria-hidden="true"></canvas><div class="wrap"><div class="mid"><h2 class="h1 ln">Brand bigger than its feed<span class="dot">?</span></h2><p class="t rv" style="--d:.3s">Thirty minutes, direct with Saurabh. No slides, no pressure.</p><div class="acts rv" style="--d:.45s"><a class="btn" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener"><span data-t="Book a 30-min call">Book a 30-min call</span></a></div></div>
+<div class="fcols"><div><a class="brand" href="/"><img src="/assets/img/logo/wordmark-light.png" alt="Saurabh Tripathi" width="480" height="122" loading="lazy"></a><p class="t" style="max-width:22em">Off the clock: Formula 1, space opera, and old games he has already finished.</p></div>
+<ul><li><a href="/about.html">About</a></li><li><a href="/work.html">Work</a></li><li><a href="/opus-momentum.html">Opus Momentum</a></li><li><a href="/writing.html">Writing</a></li><li><a href="/contact.html">Contact</a></li></ul><ul><li><a href="https://www.linkedin.com/in/saurabhtripathionline/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.linkedin.com/newsletters/building-momentum-7291532655647436800/" target="_blank" rel="noopener">Newsletter</a></li><li><a href="https://opusmomentum.com" target="_blank" rel="noopener">opusmomentum.com</a></li></ul>
+<ul><li><a href="mailto:saurabh@opusmomentum.com">saurabh@opusmomentum.com</a></li><li><a href="mailto:contact@saurabhtripathi.in">contact@saurabhtripathi.in</a></li><li><a href="tel:+919238175836">+91 92381 75836</a></li></ul></div>
+<div class="colo"><span>© 2026 Saurabh Tripathi, Opus Momentum Digital LLP</span><button class="hush" type="button">Pause motion</button><a href="/privacy.html">Privacy</a></div></div></footer>
+<script defer src="/assets/js/site.js" onerror="document.documentElement.classList.remove('js','boot')"></script>
+<script defer src="/assets/js/reading.js" onerror="document.documentElement.classList.remove('js','boot')"></script>
+<script defer src="/assets/js/cookie-banner.js"></script>
 </body>
 </html>

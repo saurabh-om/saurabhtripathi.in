@@ -25,138 +25,85 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon/favicon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-touch-icon.png" />
-  <meta name="theme-color" content="#0e0e0e" />
-  <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/css/studio.css" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="alternate" type="application/rss+xml" title="Saurabh Tripathi - Building Momentum" href="/feed.xml" />
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+  <link rel="stylesheet" href="/assets/css/reading.css" />
   <script>document.documentElement.classList.add('js')</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Why Some Brands Shouldn’t Hire a Marketing Agency (Even If I Run One)", "description": "Five situations where a brand should not hire a marketing agency yet, from tiny budgets and micromanagement to constant pivots, and what to do instead.", "datePublished": "2025-03-28", "dateModified": "2025-03-28", "wordCount": 1373, "url": "https://saurabhtripathi.in/writing/why-some-brands-shouldnt-hire-a-marketing-agency.html", "mainEntityOfPage": "https://saurabhtripathi.in/writing/why-some-brands-shouldnt-hire-a-marketing-agency.html", "image": "https://saurabhtripathi.in/assets/img/og/writing-why-some-brands-shouldnt-hire-a-marketing-agency.png", "inLanguage": "en-IN", "about": [{"@type": "Thing", "name": "Agency operations"}], "keywords": ["Agency operations"], "isPartOf": {"@type": "Blog", "name": "Building Momentum", "url": "https://saurabhtripathi.in/writing.html"}, "sameAs": "https://www.linkedin.com/pulse/why-some-brands-shouldnt-hire-marketing-agency-even-i-tripathi-kcvvf", "author": {"@id": "https://saurabhtripathi.in/#person"}, "publisher": {"@id": "https://saurabhtripathi.in/#person"}, "abstract": "Not every brand should hire a marketing agency. Hold off if your budget cannot fund media as well as fees, if you need to approve every comma, if you have not defined your brand and audience, if your product pivots every few weeks, or if you plan to hand over the work and disappear. Fix those first."}</script>
 </head>
 <body>
-  <!-- Phosphor icons (regular) -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <symbol id="i-arrow-ur" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol>
-      <symbol id="i-arrow-ul" viewBox="0 0 256 256" fill="currentColor"><path d="M197.66,69.66,83.31,184H168a8,8,0,0,1,0,16H64a8,8,0,0,1-8-8V88a8,8,0,0,1,16,0v84.69L186.34,58.34a8,8,0,0,1,11.32,11.32Z"/></symbol>
-      <symbol id="i-pin" viewBox="0 0 256 256" fill="currentColor"><path d="M128,16a88.1,88.1,0,0,0-88,88c0,75.3,80,132.17,83.41,134.55a8,8,0,0,0,9.18,0C136,236.17,216,179.3,216,104A88.1,88.1,0,0,0,128,16Zm0,206.8C109.74,209.85,56,166.2,56,104a72,72,0,0,1,144,0C200,166.2,146.26,209.85,128,222.8ZM128,72a32,32,0,1,0,32,32A32,32,0,0,0,128,72Zm0,48a16,16,0,1,1,16-16A16,16,0,0,1,128,120Z"/></symbol>
-      <symbol id="i-linkedin" viewBox="0 0 256 256" fill="currentColor"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></symbol>
-      <symbol id="i-mail" viewBox="0 0 256 256" fill="currentColor"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM98.71,128,40,181.81V74.19Zm11.84,10.85,12,11.05a8,8,0,0,0,10.82,0l12-11.05,58,53.15H52.57ZM157.29,128,216,74.18V181.82ZM208,64,128,137.35,48,64Z"/></symbol>
-      <symbol id="i-phone" viewBox="0 0 256 256" fill="currentColor"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></symbol>
-      <symbol id="i-newspaper" viewBox="0 0 256 256" fill="currentColor"><path d="M224,56H48A16,16,0,0,0,32,72V192a24,24,0,0,0,24,24H216a24,24,0,0,0,24-24V72A16,16,0,0,0,224,56ZM56,200a8,8,0,0,1-8-8V72H224V192a8,8,0,0,1-8,8ZM80,104a8,8,0,0,1,8-8H184a8,8,0,0,1,0,16H88A8,8,0,0,1,80,104Zm0,32a8,8,0,0,1,8-8H184a8,8,0,0,1,0,16H88A8,8,0,0,1,80,136Zm0,32a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H88A8,8,0,0,1,80,168Z"/></symbol>
-      <symbol id="i-clock" viewBox="0 0 256 256" fill="currentColor"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol>
-    </defs>
-  </svg>
-
-  <a class="skip-link" href="#main">Skip to content</a>
-  <span data-header-sentinel style="position:absolute;top:0;left:0;width:1px;height:24px" aria-hidden="true"></span>
-
-  <header class="site-header">
-    <nav class="nav wrap" aria-label="Primary">
-      <a class="nav-brand" href="/" aria-label="Saurabh Tripathi, home">
-        <img src="/assets/img/logo/wordmark-light.png" alt="Saurabh Tripathi" width="480" height="122" />
-      </a>
-      <ul class="nav-links">
-        <li><a href="/about.html">About</a></li>
-        <li><a href="/work.html">Work</a></li>
-        <li><a href="/opus-momentum.html">Opus Momentum</a></li>
-        <li><a href="/writing.html" aria-current="page">Writing</a></li>
-        <li><a href="/contact.html">Contact</a></li>
-        <li><a class="btn btn-sm" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener">Book a call <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></li>
-      </ul>
-      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
-    </nav>
-  </header>
-  <div class="mobile-menu" id="mobile-menu">
-    <a href="/about.html">About</a>
-    <a href="/work.html">Work</a>
-    <a href="/opus-momentum.html">Opus Momentum</a>
-    <a href="/writing.html" aria-current="page">Writing</a>
-    <a href="/contact.html">Contact</a>
-    <a class="btn" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener">Book a call <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-  </div>
-
-  <main id="main">
-
-    <section class="page-hero essay-hero">
-      <div class="wrap" data-reveal>
-        <div class="hero-meta label">
-          <span><a href="/writing.html">Building Momentum</a> · Issue 08</span>
-        </div>
-        <h1 class="display rise">Why Some Brands Shouldn’t Hire a Marketing Agency (Even If I Run One)</h1>
-        <dl class="facts three rise" style="--d:200ms">
-          <div><dt>Published</dt><dd><time datetime="2025-03-28">28 March 2025</time></dd></div>
-          <div><dt>Reading time</dt><dd>6 min</dd></div>
-          <div><dt>Written by</dt><dd>Saurabh Tripathi</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="section" style="border-top:0;padding-top:0">
-      <div class="wrap">
-        <aside class="tldr" aria-label="Summary">
-          <p class="label">Summary</p>
-          <p>Not every brand should hire a marketing agency. Hold off if your budget cannot fund media as well as fees, if you need to approve every comma, if you have not defined your brand and audience, if your product pivots every few weeks, or if you plan to hand over the work and disappear. Fix those first.</p>
-        </aside>
-        <article class="essay">
+<a class="skip" href="#main">Skip to content</a>
+<div class="veil" aria-hidden="true"><p class="h1"><span class="w">Curiosity</span> <br class="mb">is a practice<span style="color:var(--hot)">.</span></p><u></u></div>
+<div class="frame" aria-hidden="true"></div>
+<header class="nav"><div class="wrap">
+<a class="brand" href="/" aria-label="Saurabh Tripathi, home"><img src="/assets/img/logo/wordmark.png" alt="Saurabh Tripathi" width="480" height="122"><img class="lt" src="/assets/img/logo/wordmark-light.png" alt="" width="480" height="122"></a>
+<nav class="links" id="menu" aria-label="Primary"><a href="/about.html">About</a><a href="/work.html">Work</a><a href="/opus-momentum.html">Opus Momentum</a><a aria-current="page" href="/writing.html">Writing</a><a href="/contact.html">Contact</a><a class="btn" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener"><span data-t="Book a call">Book a call</span></a></nav>
+<a class="btn s" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener"><span data-t="Book a call">Book a call</span></a>
+<button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</div></header>
+<main id="main">
+<section class="top"><canvas class="air" aria-hidden="true"></canvas><div class="wrap"><div class="mid"><p class="back rv"><a href="/writing.html">Building Momentum</a> Issue 08</p><h1 class="ln">Why Some Brands Shouldn’t Hire a Marketing Agency (Even If I Run One)</h1></div><dl class="facts ef"><div><dt>Published</dt><dd><time datetime="2025-03-28">28 March 2025</time></dd></div><div><dt>Reading time</dt><dd>6 min</dd></div><div><dt>Written by</dt><dd>Saurabh Tripathi</dd></div></dl></div></section>
+<section class="sec pad"><div class="wrap story"><nav class="ix" aria-label="On this page"><ol><li><a href="#s1">1. The “Shoestring Budget Meets Sky-High Expectations” Crowd</a></li><li><a href="#s2">2. The Control Freaks (Yes, I Said It)</a></li><li><a href="#s3">3. The “We Have No Clue Who We Are” Crowd</a></li><li><a href="#s4">4. Startups in Hyper-Test Mode</a></li><li><a href="#s5">5. The “I Just Want to Ghost My Agency” Mindset</a></li><li><a href="#s6">Putting It All Together</a></li></ol></nav><article class="es2"><aside class="note2"><b>Summary</b><p>Not every brand should hire a marketing agency. Hold off if your budget cannot fund media as well as fees, if you need to approve every comma, if you have not defined your brand and audience, if your product pivots every few weeks, or if you plan to hand over the work and disappear. Fix those first.</p></aside>
 <p class="greeting">Hey there,</p>
 <p class="first-para">I know this might sound crazy coming from someone who runs a marketing agency, but here’s the truth: <strong>not every brand should hire us</strong>—or any other agency for that matter. Sometimes, spending money on an outside firm is the last thing your company needs. Other times, internal roadblocks make agency partnerships more trouble than they’re worth.</p>
 <p>Don’t get me wrong: a great agency can be transformative for the right brand at the right time. But let’s talk about the flipside—those situations where you should hold off on hiring an agency. Read on if you want to save yourself from a potentially expensive headache.</p>
-<h2>1. The “Shoestring Budget Meets Sky-High Expectations” Crowd</h2>
+<h2 id="s1">1. The “Shoestring Budget Meets Sky-High Expectations” Crowd</h2>
 <h3>Why This Is a Problem</h3>
 <p>You might say: “I’m running on a super-tight budget. I’ll just hire an agency for a small retainer, and they’ll blow my metrics through the roof.” If that’s your mindset, you’re setting yourself up for disappointment. Effective marketing requires a consistent, realistic budget—particularly if you want real ROI from channels like Google Ads, Facebook Ads, or extensive content marketing campaigns.</p>
 <p>While it’s tempting to believe an agency will magically stretch your every dollar, the truth is there are hard costs involved. Beyond agency fees, you need funds for paid ads, design work, analytics tools, and possibly new technology to support your campaigns.</p>
 <h3>What to Do Instead</h3>
-<ul>
+<ul class="pl">
   <li><strong>Go Lean &amp; In-House:</strong> If your budget is razor-thin, you can still generate leads and brand awareness by leveraging organic channels. Focus on basic <strong>search engine optimization (SEO)</strong> for your website, consistently posting on social media, and building an email list.</li>
   <li><strong>Self-Educate:</strong> Dive into credible resources like <a href="https://blog.hubspot.com/" target="_blank" rel="noopener">HubSpot’s Marketing Blog</a>, Neil Patel’s tutorials, or Moz’s guides. You’ll find plenty of free or low-cost tools and how-to guides that can help you gain traction without draining your wallet.</li>
 </ul>
 <p><strong>Pro Tip:</strong> Define what “success” actually means in numbers. That way, if you eventually hire an agency, everyone’s aligned on realistic KPIs from day one.</p>
-<h2>2. The Control Freaks (Yes, I Said It)</h2>
+<h2 id="s2">2. The Control Freaks (Yes, I Said It)</h2>
 <h3>Why This Is a Problem</h3>
 <p>Let’s be honest: marketing agencies work best when they have some breathing room to innovate and optimize. If you’re the kind of brand owner who wants to review every comma in every sentence, micro-manage every social media caption, and second-guess every design choice, you might do more harm than good. Agencies thrive on collaboration, not micromanagement.</p>
 <p>Asking for updates and clarifications is normal—healthy, even. But there’s a difference between providing constructive feedback and stifling your agency’s creative process. If you can’t let them do their job, you’ll end up paying for a service you never truly benefit from.</p>
 <h3>What to Do Instead</h3>
-<ul>
+<ul class="pl">
   <li><strong>Hire a Consultant for Strategy Only:</strong> If you want to stay in the driver’s seat, you could pay a consultant to advise you on high-level strategy while your in-house team executes.</li>
   <li><strong>Learn the Basics of Delegation:</strong> Practice letting go of smaller tasks. Focus on outcomes rather than micromanaging how every post is crafted or how each ad is targeted.</li>
 </ul>
 <p><strong>Pro Tip:</strong> Establish a review process that allows for significant input, but also grants your agency some autonomy. A single weekly or bi-weekly check-in can keep you informed without strangling creativity.</p>
-<h2>3. The “We Have No Clue Who We Are” Crowd</h2>
+<h2 id="s3">3. The “We Have No Clue Who We Are” Crowd</h2>
 <h3>Why This Is a Problem</h3>
 <p>You might have a killer product or service, but if you don’t know your <strong>brand identity</strong>, your <strong>unique selling proposition (USP)</strong>, or your <strong>target audience</strong>, an agency will spend too much time (and your money) figuring it out for you. That’s not their core job—though some full-service agencies can help with brand discovery, it’s usually expensive and time-consuming.</p>
 <p>If you’re still experimenting to find your ideal customer or pivoting your business model every month, you’ll struggle to see consistent results from an agency’s marketing efforts.</p>
 <h3>What to Do Instead</h3>
-<ul>
+<ul class="pl">
   <li><strong>Craft Your Brand DNA:</strong> Define your mission, vision, core values, and brand tone. Even a one-page “brand bible” can give you clarity.</li>
   <li><strong>Conduct Basic Market Research:</strong> User interviews, focus groups, and competitor analyses can help you validate (or invalidate) your assumptions about your target audience.</li>
   <li><strong>Test Internally:</strong> Run small in-house experiments—like short social media campaigns or minimal viable product (MVP) launches—to identify who responds best.</li>
 </ul>
 <p><strong>Pro Tip:</strong> Once you have a clear picture of your brand identity and target audience, you’ll be in a stronger position to see tangible results from external marketing help.</p>
-<h2>4. Startups in Hyper-Test Mode</h2>
+<h2 id="s4">4. Startups in Hyper-Test Mode</h2>
 <h3>Why This Is a Problem</h3>
 <p>If you’re a startup still juggling multiple product ideas, pivoting between B2C and B2B, or reevaluating your pricing every week, hiring a marketing agency may be premature. Agencies thrive on consistency and strategic planning. If your core offering changes by the time they finish drafting your landing pages, everyone’s wasted time (and money).</p>
 <p>Testing is crucial for startups, but it can create chaos for external partners. Your marketing agency will anchor on your initial brief, only to find it outdated a month later.</p>
 <h3>What to Do Instead</h3>
-<ul>
+<ul class="pl">
   <li><strong>Execute DIY Sprints:</strong> Focus on <strong>agile marketing</strong> techniques in-house. Launch small, quick campaigns to gather data—like a series of Facebook ads testing different value propositions.</li>
   <li><strong>Document What You Learn:</strong> Once you finalize your product or service offering, you’ll have a backlog of data that can guide a future agency partnership.</li>
 </ul>
 <p><strong>Pro Tip:</strong> If you absolutely need outside expertise, consider short-term engagements with freelancers who can adapt more flexibly than a full agency retainer might allow.</p>
-<h2>5. The “I Just Want to Ghost My Agency” Mindset</h2>
+<h2 id="s5">5. The “I Just Want to Ghost My Agency” Mindset</h2>
 <h3>Why This Is a Problem</h3>
 <p>A successful marketing agency relationship is all about <strong>two-way communication</strong>. If you’re the type who wants to outsource all marketing tasks and then disappear, expect lackluster results. Agencies need feedback, access to your brand assets, and periodic sign-offs to ensure campaigns align with your goals.</p>
 <p>Without regular check-ins, the agency might run ads that are off-brand or produce content that doesn’t match your latest offers. Trust me, I’ve seen it happen—and it’s painful on all sides.</p>
 <h3>What to Do Instead</h3>
-<ul>
+<ul class="pl">
   <li><strong>Hire Freelancers for Task-Based Work:</strong> If you simply need tasks done—like graphic design, blog writing, or basic SEO tweaks—freelancers can handle these projects without the collaborative approach an agency demands.</li>
   <li><strong>Build a Small Internal “Task Force”:</strong> If you prefer total control over execution, hire a few part-time specialists internally. That way, you set the pace, goals, and communication style.</li>
 </ul>
 <p><strong>Pro Tip:</strong> An agency partnership is a relationship, not a vending machine. If you’re not comfortable with that dynamic, opt for more transactional solutions until you’re ready to collaborate.</p>
-<h2>Putting It All Together</h2>
+<h2 id="s6">Putting It All Together</h2>
 <p>So there you have it: <strong>five situations where hiring a marketing agency might be a bad move</strong>, even though I run one. It’s not a failure on your part or the agency’s—sometimes, the timing or the circumstances just aren’t right.</p>
 <p>Here’s the bottom line:</p>
-<ul>
+<ul class="pl">
   <li>If your budget is nonexistent, agencies can’t pull off magic.</li>
   <li>If you can’t relinquish a bit of creative control, you’ll stifle results.</li>
   <li>If you’re unsure of your brand identity, nail that down first.</li>
@@ -167,92 +114,18 @@
 <p><strong>Which category resonates with you most?</strong> Don’t be shy—drop me a message or comment. Sometimes, just recognizing where you are is all the clarity you need to move forward.</p>
 <p>आपका ही,</p>
 <p>Saurabh</p>
-        </article>
-
-        <section class="related" aria-labelledby="related-h">
-          <h2 id="related-h">Related work &amp; essays</h2>
-          <ul>
-            <li><a href="/work/seo-job-aggregator-page-3-to-page-1.html"><span>Case study</span><strong>Why I spent the first three weeks of an SEO project not doing SEO</strong></a></li>
-            <li><a href="/work/dubai-business-setup-meta-ads.html"><span>Case study</span><strong>Selling on honesty in an ad category that sells on price</strong></a></li>
-            <li><a href="/writing/questions-to-ask-a-marketing-agency-before-hiring.html"><span>Essay · Issue 10</span><strong>7 Questions You Should Ask Any Marketing Agency Before You Hire Them</strong></a></li>
-            <li><a href="/writing/is-your-marketing-agency-lying-to-you.html"><span>Essay · Issue 03</span><strong>How to Spot If Your Marketing Agency Is Lying to You</strong></a></li>
-          </ul>
-          <p class="related-note">Want this kind of thinking on your account? See how <a href="/opus-momentum.html">Opus Momentum</a> works.</p>
-        </section>
-
-        <aside class="origin">
-          <p>First published in <strong>Building Momentum</strong>, Saurabh's newsletter on LinkedIn.</p>
-          <div class="acts">
-            <a class="btn" href="https://www.linkedin.com/newsletters/building-momentum-7291532655647436800/" target="_blank" rel="noopener">Subscribe on LinkedIn <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-            <a class="link-arrow" href="https://www.linkedin.com/pulse/why-some-brands-shouldnt-hire-marketing-agency-even-i-tripathi-kcvvf" target="_blank" rel="noopener">Comment on the original <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-          </div>
-        </aside>
-
-        <nav class="issue-nav" aria-label="More issues">
-          <a class="prev" href="/writing/does-facebook-matter-for-marketing-in-india.html"><span>Older</span><strong>Does Facebook Even Matter for Marketing in India?</strong></a>
-          <a class="next" href="/writing/why-your-brand-isnt-going-viral.html"><span>Newer</span><strong>Why Your Brand Isn’t Going Viral (And What to Do About It)</strong></a>
-        </nav>
-        <p class="issue-all"><a class="link-arrow" href="/writing.html">All issues <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></p>
-      </div>
-    </section>
-
-    <section class="closing" aria-labelledby="closing-h">
-      <div class="wrap" data-reveal>
-        <h2 id="closing-h" class="display sm rise">Got something to <span class="hl">talk about</span>?</h2>
-        <p class="lede rise">Thirty minutes, direct with Saurabh. No slides, no sales pitch.</p>
-        <div class="closing-row rise">
-          <a class="btn" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener">Book a 30-min call <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-          <span class="label">Thirty minutes · Direct with Saurabh · No slides</span>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div class="footer-statement">
-          <p class="s">Make work that <em>compounds.</em></p>
-          <span class="sig">A note from Saurabh</span>
-          <p class="bio">Digital marketer and founder of Opus Momentum. Based in Bhopal, working with clients across India, the US, Canada, and Australia.</p>
-        </div>
-        <div class="footer-col">
-          <span class="h">Site</span>
-          <ul>
-            <li><a href="/about.html">About</a></li>
-            <li><a href="/work.html">Work</a></li>
-            <li><a href="/opus-momentum.html">Opus Momentum</a></li>
-            <li><a href="/writing.html">Writing</a></li>
-            <li><a href="/contact.html">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-col contact">
-          <span class="h">Contact</span>
-          <ul>
-            <li><a href="mailto:saurabh@opusmomentum.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>saurabh@opusmomentum.com</a></li>
-            <li><a href="mailto:contact@saurabhtripathi.in"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>contact@saurabhtripathi.in</a></li>
-            <li><a href="tel:+919238175836"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>+91 92381 75836</a></li>
-            <li><span class="meta"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bhopal · IST (UTC+5:30)</span></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <span class="h">Elsewhere</span>
-          <ul>
-            <li><a href="https://www.linkedin.com/in/saurabhtripathionline/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
-            <li><a href="https://www.linkedin.com/newsletters/building-momentum-7291532655647436800/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-newspaper"/></svg>Building Momentum</a></li>
-            <li><a href="https://opusmomentum.com" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg>opusmomentum.com</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="colophon">
-        <span>&copy; 2026 Saurabh Tripathi · Opus Momentum Digital LLP</span>
-        <span>Website by <a href="https://opusmomentum.com" target="_blank" rel="noopener">opusmomentum.com</a> · <a href="/privacy.html">Privacy</a></span>
-      </div>
-    </div>
-  </footer>
-
-  <script defer src="/assets/js/studio.js"></script>
-  <script defer src="/assets/js/cookie-banner.js"></script>
+        <p class="src">First published in <strong>Building Momentum</strong>, Saurabh’s newsletter on LinkedIn.</p><p class="also"><a class="more" href="https://www.linkedin.com/newsletters/building-momentum-7291532655647436800/" target="_blank" rel="noopener">Subscribe on LinkedIn <svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="more" href="https://www.linkedin.com/pulse/why-some-brands-shouldnt-hire-marketing-agency-even-i-tripathi-kcvvf" target="_blank" rel="noopener">Comment on the original <svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></p><p class="also old">Previous issue: <a href="/writing/does-facebook-matter-for-marketing-in-india.html">Does Facebook Even Matter for Marketing in India?</a></p></article></div></section>
+<section class="sec pad"><div class="wrap wr"><h2 class="h2 ln">Related work and essays</h2><ul class="es"><li><a href="/work/seo-job-aggregator-page-3-to-page-1.html"><time class="sm">Case study</time><h3 class="h3">Why I spent the first three weeks of an SEO project not doing SEO</h3><svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></li><li><a href="/work/dubai-business-setup-meta-ads.html"><time class="sm">Case study</time><h3 class="h3">Selling on honesty in an ad category that sells on price</h3><svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></li><li><a href="/writing/questions-to-ask-a-marketing-agency-before-hiring.html"><time class="sm">Essay · Issue 10</time><h3 class="h3">7 Questions You Should Ask Any Marketing Agency Before You Hire Them</h3><svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></li><li><a href="/writing/is-your-marketing-agency-lying-to-you.html"><time class="sm">Essay · Issue 03</time><h3 class="h3">How to Spot If Your Marketing Agency Is Lying to You</h3><svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></li></ul><p class="t wn">Want this kind of thinking on your account? See how <a href="/opus-momentum.html">Opus Momentum</a> works.</p></div></section>
+<section class="sec pad"><div class="wrap"><a class="next" href="/writing/why-your-brand-isnt-going-viral.html"><canvas aria-hidden="true"></canvas><div><span>Next issue</span><h2>Why Your Brand Isn’t Going Viral (And What to Do About It)</h2></div><svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div></section>
+<div class="read" aria-hidden="true"></div>
+</main>
+<footer class="foot sec"><canvas aria-hidden="true"></canvas><div class="wrap"><div class="mid"><h2 class="h1 ln">Got something to talk about<span class="dot">?</span></h2><p class="t rv" style="--d:.3s">Thirty minutes, direct with Saurabh. No slides, no pressure.</p><div class="acts rv" style="--d:.45s"><a class="btn" href="https://zcal.co/opusmomentum/meet" target="_blank" rel="noopener"><span data-t="Book a 30-min call">Book a 30-min call</span></a></div></div>
+<div class="fcols"><div><a class="brand" href="/"><img src="/assets/img/logo/wordmark-light.png" alt="Saurabh Tripathi" width="480" height="122" loading="lazy"></a><p class="t" style="max-width:22em">Off the clock: Formula 1, space opera, and old games he has already finished.</p></div>
+<ul><li><a href="/about.html">About</a></li><li><a href="/work.html">Work</a></li><li><a href="/opus-momentum.html">Opus Momentum</a></li><li><a href="/writing.html">Writing</a></li><li><a href="/contact.html">Contact</a></li></ul><ul><li><a href="https://www.linkedin.com/in/saurabhtripathionline/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.linkedin.com/newsletters/building-momentum-7291532655647436800/" target="_blank" rel="noopener">Newsletter</a></li><li><a href="https://opusmomentum.com" target="_blank" rel="noopener">opusmomentum.com</a></li></ul>
+<ul><li><a href="mailto:saurabh@opusmomentum.com">saurabh@opusmomentum.com</a></li><li><a href="mailto:contact@saurabhtripathi.in">contact@saurabhtripathi.in</a></li><li><a href="tel:+919238175836">+91 92381 75836</a></li></ul></div>
+<div class="colo"><span>© 2026 Saurabh Tripathi, Opus Momentum Digital LLP</span><button class="hush" type="button">Pause motion</button><a href="/privacy.html">Privacy</a></div></div></footer>
+<script defer src="/assets/js/site.js" onerror="document.documentElement.classList.remove('js','boot')"></script>
+<script defer src="/assets/js/reading.js" onerror="document.documentElement.classList.remove('js','boot')"></script>
+<script defer src="/assets/js/cookie-banner.js"></script>
 </body>
 </html>

@@ -21,6 +21,16 @@ python3 build-og.py        # social cards (needs Pillow)
 python3 -m http.server 8000
 ```
 
+## Redesign published (Dec 27, 2026) - read this first
+
+All pages now use the light design. This replaces the "dark studio system" notes in Architecture above.
+
+- **Styles and scripts:** every page loads `assets/css/site.css` + `assets/js/site.js`, plus its own pair (`about`, `work`, `opus`, `writing`, `contact`, `reading`; the home page adds only `home.js`). `reading.*` covers case studies, essays, `privacy.html` and `404.html`. Font: Inter (`inter-latin-var.woff2`).
+- **Analytics:** unchanged. `assets/js/cookie-banner.js` loads GA4 `G-K1F9JJ0139` only after consent; the banner is styled in `site.css`. `opus.js` still sends `fit_check_complete`.
+- **Do not run `build-writing.py` or `build-llms.py` as they are.** They still write and read the old design's markup, so they would overwrite the new essay pages. Update them first. Until then edit pages by hand.
+- `assets/css/studio.css`, `assets/js/studio.js` and the Archivo and Geist fonts are only used by the old design.
+- **The old site** is kept under the git tag `old-site-2026-12-27`.
+
 ## Recent State (Dec 2, 2026)
 
 Completed an AEO and GEO optimization pass on `main`:
