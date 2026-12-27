@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var $ = function (s, c) { return (c || document).querySelector(s); }, all = function (s, c) { return [].slice.call((c || document).querySelectorAll(s)); };
-  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches || !document.documentElement.classList.contains('js'); // no js class: the script came late and the page is already showing, so nothing moves
   var clamp = function (v) { return Math.max(0, Math.min(1, v)); }, soft = function (t) { t = clamp(t); return t * t * (3 - 2 * t); }, out = function (t) { return 1 - Math.pow(1 - clamp(t), 4); };
 
   // Runs f(0..1) once over ms.
