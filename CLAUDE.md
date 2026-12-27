@@ -45,6 +45,17 @@ Completed an AEO and GEO optimization pass on `main`:
 
 SEO and AEO pass (scope in `SEO-AEO-SCOPE.md`, kept out of git): `robots.txt` no longer blocks `/privacy.html` and names AI crawlers; `type-specimen.html` removed; logos and heavy images moved to WebP with explicit dimensions; `Person.sameAs` limited to personal profiles (LinkedIn, newsletter, YouTube) on `index.html` and `about.html`; organization `sameAs` replaced by `subjectOf`; titles <= 60 and descriptions 140-155 chars on all 28 indexable pages; `og:site_name` and RSS `<link>` everywhere; the unverified US dental stat replaced with the Dubai Meta ads and SaaS SEO results; issue 04 refreshed with a December 2026 update (same URL); FAQs on `work.html`; AEO/GEO explained on `index.html` and `opus-momentum.html`.
 
+## Recent State (Dec 28, 2026)
+
+The redesign from Dec 27 is the live design: every page loads `site.css` + `site.js` plus its own pair (`about`, `work`, `opus`, `writing`, `contact`, `reading`). The notes above about `studio.css`, `studio.js` and `build-writing.py` describe the old design; `build-writing.py` refuses to run. Pages and essays are edited directly in HTML (mirror essay text in `_writing/*.md`).
+
+- `python3 build-llms.py` regenerates `llms.txt`, `llms-full.txt`, `feed.xml` and `sitemap.xml` from the pages. Its `ORDER` list is the case study order used everywhere (Home first six, Work, ItemList, next chain, llms files). When a core page changes, edit that page's `lastmod` in `sitemap.xml` first.
+- `python3 build-og-cases.py [slug]` draws the social card for each case study and service page (needs Chrome, or set `CHROME`).
+- Service pages live in `services/` and use only numbers from the case studies.
+- Six 2025 essays are noindex and unlisted; do not link to them from other pages.
+- Services, in this order and wording: SEO and AI search, Paid advertising, Founder LinkedIn, Social media; supporting: Websites and brand. Countries: India, the US, Canada, Australia, the UAE. No prices anywhere. No em dashes in published copy.
+- Decorative interface words sit in `data-t` attributes and are drawn by CSS, so they stay out of the page text.
+
 ## Next Steps
 
 1. Push `main` to `origin` (`git push origin main`) to publish the updates to GitHub Pages, only after Saurabh says publish.

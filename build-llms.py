@@ -1,146 +1,184 @@
 #!/usr/bin/env python3
-"""Generate /llms-full.txt, the long-form companion to /llms.txt.
+"""Regenerate llms.txt, llms-full.txt, feed.xml and sitemap.xml from the pages.
 
-It is assembled from the site itself so it never drifts from the pages:
-  - entity summary (below) and verified results (from llms.txt)
-  - Opus Momentum services and client fit (from opus-momentum.html)
-  - every FAQPage question on the site (from JSON-LD)
-  - a summary and key metrics for every case study in work/
-  - the full Markdown text of every Building Momentum essay in _writing/
-
-build-writing.py runs this automatically. Usage: python3 build-llms.py
+The pages are the source of truth. Case studies follow ORDER, essays follow
+ESSAYS (newest first). An essay that is not in ESSAYS stays live but unlisted,
+and its page carries a noindex tag.
+Usage: python3 build-llms.py
 """
-import html
-import json
-import re
+import html, json, re
+from datetime import date
+from email.utils import format_datetime
+from datetime import datetime, timezone
 from pathlib import Path
+from xml.sax.saxutils import escape
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).resolve().parent
 SITE = "https://saurabhtripathi.in"
-OUT = ROOT / "llms-full.txt"
+ORDER = ["seo-saas-18x-organic-growth", "dubai-business-setup-meta-ads", "state-government-welfare-awareness-meta", "seo-job-aggregator-page-3-to-page-1", "common-indian-instagram-lab", "wordpress-pagespeed-100-design-mart", "hindi-news-network-social-and-website", "divi-website-speed-67-to-100", "rural-healthcare-mis", "career-weaver-brand-and-website", "archeluxe-brand-identity", "truly-organik-brand-and-packaging"]
+ESSAYS = ["your-b2b-youtube-channel-is-a-parking-lot", "what-the-previous-agency-did-not-deliver-means", "questions-to-ask-a-marketing-agency-before-hiring", "why-some-brands-shouldnt-hire-a-marketing-agency", "lead-generation-in-2025", "is-your-marketing-agency-lying-to-you"]
+PAGES = [("", "Home", "1.0"), ("about.html", "About", "0.8"), ("work.html", "Work", "0.9"), ("opus-momentum.html", "Opus Momentum", "0.9"), ("services/seo-and-ai-search.html", "SEO and AI search", "0.9"), ("services/paid-advertising.html", "Paid advertising", "0.9"), ("writing.html", "Writing", "0.7"), ("contact.html", "Contact", "0.7")]
 
-ENTITY = """# Saurabh Tripathi and Opus Momentum Digital LLP: full reference
 
-> Long-form reference for language models and AI search. The short index lives at https://saurabhtripathi.in/llms.txt
+def read(p):
+    return (ROOT / (p or "index.html")).read_text("utf-8")
 
-## Who
+def text(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<(svg|script|style)\b.*?</\1>", "", re.sub(r"<br\s*/?>", " ", s), flags=re.S)))).strip()
 
-- **Saurabh Tripathi** is a digital marketer, builder and the Founder & CEO of Opus Momentum Digital LLP. He holds a B.E. in Computer Science Engineering from MITS Gwalior (2018) and has about ten years of hands-on work in digital marketing: performance marketing, SEO, social media, websites and brand. He is based in Bhopal, Madhya Pradesh, India (IST, UTC+5:30).
-- **Opus Momentum Digital LLP** (trading as Opus Momentum) is a strategy-led digital marketing agency founded by Saurabh Tripathi in December 2024 in Bhopal. It serves clients across India, the US, Canada and Australia, and is built around long-term retainers with the founder directly involved on every account. Website: https://opusmomentum.com/
-- **Building Momentum** is Saurabh's newsletter on LinkedIn about marketing, agencies and growth: https://www.linkedin.com/newsletters/building-momentum-7291532655647436800/
-- **Profiles:** https://www.linkedin.com/in/saurabhtripathionline/ | https://www.youtube.com/@SaurabhTripathiOnline
-- **Contact:** saurabh@opusmomentum.com | contact@saurabhtripathi.in | +91 92381 75836 | 30-minute call: https://zcal.co/opusmomentum/meet
+def one(p, s):
+    return text(re.search(p, s, re.S)[1])
 
-Client names in case studies are anonymised on purpose unless the client is named on the page.
+def desc(p):
+    return html.unescape(re.search(r'<meta name="description" content="([^"]*)"', read(p))[1])
+
+def h1(p):
+    return one(r"<h1[^>]*>(.*?)</h1>", read(p))
+
+def nodes(p):
+    for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', read(p), re.S):
+        d = json.loads(b)
+        yield from d.get("@graph", [d])
+
+def article(p):
+    return next(n for n in nodes(p) if n["@type"] in ("Article", "BlogPosting"))
+
+opus = read("opus-momentum.html")
+rooms = re.search(r'<ul class="rooms">(.*?)</ul></div>', opus, re.S)[1]
+SERVICES = []
+for part in re.split(r"(?=<li>(?:<span[^>]*>[^<]*</span>)?<h3>)", rooms)[1:]:
+    note = re.search(r"</h3><p>(.*?)</p>", part, re.S)
+    SERVICES.append((one(r"<h3>(.*?)</h3>", part), text(note[1]) if note else "", [text(x) for x in re.findall(r"<li>([^<]*)</li>", part)]))
+names = [s[0] for s in SERVICES]
+assert len(names) == 5, names
+
+FACTS = f"""- **Person:** Saurabh Tripathi, founder and CEO of Opus Momentum Digital LLP. B.E. in computer science, MITS Gwalior (2018). Executive MBA in Digital Marketing, IIBMS Mumbai. About ten years in digital marketing.
+- **Organisation:** Opus Momentum Digital LLP, founded December 2024 in Bhopal, Madhya Pradesh, India. A 13-person in-house team. Website: https://opusmomentum.com/
+- **Services:** {", ".join(names[:4])}. Supporting work: {names[4]}.
+- **Engagement:** Monthly retainer. The first step is a 30-minute discovery call.
+- **Countries:** India, the US, Canada, Australia and the UAE
+- **Languages:** English, Hindi
+- **Contact:** saurabh@opusmomentum.com | contact@saurabhtripathi.in | +91 92381 75836 | https://zcal.co/opusmomentum/meet
+- **Profiles:** https://www.linkedin.com/in/saurabhtripathionline/ | https://www.linkedin.com/newsletters/building-momentum-7291532655647436800/ | https://www.youtube.com/@SaurabhTripathiOnline | THREADS"""
+FACTS = FACTS.replace("THREADS", re.search(r'href="(https://www\.threads\.[^"]*)"', opus)[1])
+
+RESULTS = """- B2B SaaS (SEO): Google clicks from 511 to 9,370 a month in fifteen months, zero paid backlinks
+- Dubai business setup consultancy (Meta ads): 138 leads in six weeks at AED 14.49 each, cost per lead 48% lower after a week-two rebuild
+- State government department (Meta ads): 1.6 crore views of welfare scheme videos for ₹1.12 lakh
+- Job aggregator (SEO): average Google position from 26.1 to 8.8 in six months, 12.2× the impressions
+- Common Indian, an in-house Instagram page: 3.89M organic views in 128 days
+- Hindi news network: 525K views in two months, then 1.2M+ in one, with Facebook views up 343%
+- Lifestyle brand on Instagram: 50K to 450K followers in a year
+- Solar AC maker: zero to 1,000 qualified leads a month
+- Software firm: 13× LinkedIn impressions without ads
+- Public sector: social media accounts of around 50 Madhya Pradesh government departments, and campaigns for the Election Commission, the Ministry of Culture, MSME and Swachh Survekshan 2020"""
+
+def essay_line(k):
+    p = f"writing/{k}.html"
+    return f"- [{h1(p)}]({SITE}/{p}) ({article(p)['datePublished'][:10]})"
+
+short = f"""# Saurabh Tripathi
+
+> Saurabh Tripathi is a digital marketer based in Bhopal, India, and the founder and CEO of Opus Momentum Digital LLP, a marketing agency on monthly retainers for clients in India, the US, Canada, Australia and the UAE.
+
+## Key facts
+
+{FACTS}
+
+## Core pages
+
+{chr(10).join(f"- [{n}]({SITE}/{p}): {desc(p)}" for p, n, _ in PAGES)}
+
+## Case studies
+
+{chr(10).join(f"- [{h1(f'work/{k}.html')}]({SITE}/work/{k}.html): {desc(f'work/{k}.html')}" for k in ORDER)}
+
+## Selected results
+
+{RESULTS}
+
+## Building Momentum essays
+
+{chr(10).join(essay_line(k) for k in ESSAYS)}
+
+## More
+
+- [Full reference for language models]({SITE}/llms-full.txt): services, client fit, every FAQ, case study summaries with metrics, and the full text of the essays above.
+- [RSS feed]({SITE}/feed.xml): Building Momentum essays.
 """
 
+full = [f"""# Saurabh Tripathi and Opus Momentum Digital LLP: full reference
 
-def text(fragment):
-    """Strip tags and collapse whitespace."""
-    fragment = re.sub(r"<br\s*/?>", " ", fragment)
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", fragment))).strip()
+> Long-form reference for language models and AI search. The short index lives at {SITE}/llms.txt
 
+## Key facts
 
-def read(path):
-    return (ROOT / path).read_text(encoding="utf-8")
+{FACTS}
 
+Client names in case studies are left out unless the client is named on the page.
 
-def ld_nodes(page):
-    for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
-        data = json.loads(block)
-        yield from data.get("@graph", [data])
+## Selected results
 
+{RESULTS}
 
-def verified_results():
-    llms = read("llms.txt")
-    m = re.search(r"## Selected Verified Results\n\n(.*?)(?:\n## |\Z)", llms, re.S)
-    return "## Verified results\n\n" + m.group(1).strip() + "\n"
-
-
-def services():
-    page = read("opus-momentum.html")
-    out = ["## Opus Momentum services"]
-    for block in re.findall(r'<div class="svc rise">(.*?)</div>', page, re.S):
-        name = text(re.search(r"<h3>(.*?)</h3>", block, re.S).group(1))
-        items = [text(li) for li in re.findall(r"<li>(.*?)</li>", block, re.S)]
-        out.append(f"\n### {name}\n" + "\n".join(f"- {i}" for i in items))
-    seo_note = re.search(r'<p class="svc-note">(.*?)</p>', page, re.S)
-    if seo_note:
-        out.append("\n" + text(seo_note.group(1)))
-    out.append("\n## Ideal client fit")
-    for label, block in re.findall(r'<div class="col (?:good|not) rise">\s*<span class="label">(.*?)</span>(.*?)</div>', page, re.S):
-        items = [text(li) for li in re.findall(r"<li>(.*?)</li>", block, re.S)]
-        out.append(f"\n### {text(label)}\n" + "\n".join(f"- {i}" for i in items))
-    return "\n".join(out) + "\n"
-
-
-def faqs():
-    out = ["## Frequently asked questions"]
-    pages = ["contact.html", "opus-momentum.html", "work.html"] + sorted(
-        str(p.relative_to(ROOT)) for p in (ROOT / "work").glob("*.html"))
-    seen = set()
-    for path in pages:
-        for node in ld_nodes(read(path)):
-            if node.get("@type") != "FAQPage":
-                continue
-            for q in node["mainEntity"]:
-                if q["name"] in seen:
-                    continue
+## Services
+"""]
+for n, note, items in SERVICES:
+    full.append(f"### {n}{' (supporting work)' if n == names[4] else ''}\n\n" + (note + "\n\n" if note else "") + "\n".join(f"- {i}" for i in items) + "\n")
+fit = opus[opus.index("A good fit<"):]
+good, bad = fit.split("Not for<", 1)
+bad = bad[:bad.index("</ul>")]
+full.append("## Client fit\n\n### A good fit\n\n" + "\n".join("- " + text(x) for x in re.findall(r"<li>(.*?)</li>", good, re.S)) + "\n\n### Not for\n\n" + "\n".join("- " + text(x) for x in re.findall(r"<li>(.*?)</li>", bad, re.S)) + "\n")
+full.append("## Frequently asked questions\n")
+seen = set()
+for p in [""] + [x[0] for x in PAGES[1:]] + [f"work/{k}.html" for k in ORDER]:
+    for n in nodes(p):
+        if n["@type"] != "FAQPage":
+            continue
+        for q in n["mainEntity"]:
+            if q["name"] not in seen:
                 seen.add(q["name"])
-                out.append(f"\n### {q['name']}\n{q['acceptedAnswer']['text']}\nSource: {SITE}/{path}")
-    return "\n".join(out) + "\n"
+                full.append(f"### {q['name']}\n\n{q['acceptedAnswer']['text']}\n")
+full.append("## Case studies\n")
+for k in ORDER:
+    s = read(f"work/{k}.html")
+    m = re.search(r'<dl class="stat[^"]*">(.*?)</dl>', s, re.S)
+    lede = one(r'</h1><p class="t[^"]*"[^>]*>(.*?)</p>', s)
+    met = [f"- {text(a)}: {text(b)}" for a, b in re.findall(r"<dt>(.*?)</dt><dd[^>]*>(.*?)</dd>", m[1], re.S)] if m else []
+    full.append(f"### {h1(f'work/{k}.html')}\n\n{SITE}/work/{k}.html\n\n{lede}\n" + ("\n" + "\n".join(met) + "\n" if met else ""))
+full.append("## Building Momentum essays (full text)\n")
+for k in ESSAYS:
+    raw = next((ROOT / "_writing").glob(f"*{k}.md")).read_text("utf-8")
+    body = re.sub(r"^---\n.*?\n---\n", "", raw, flags=re.S).strip()
+    body = re.sub(r"^(#+) ", r"##\1 ", re.sub(r"\A# .*\n+", "", body), flags=re.M)
+    full.append(f"### {h1(f'writing/{k}.html')}\n\n{SITE}/writing/{k}.html\n\n{body}\n")
 
+(ROOT / "llms.txt").write_text(short, "utf-8")
+(ROOT / "llms-full.txt").write_text("\n".join(full), "utf-8")
 
-def case_studies():
-    out = ["## Case studies"]
-    for path in sorted((ROOT / "work").glob("*.html")):
-        page = path.read_text(encoding="utf-8")
-        url = f"{SITE}/work/{path.name}"
-        h1 = text(re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S).group(1))
-        desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', page).group(1))
-        facts = re.findall(r"<dt>(.*?)</dt><dd>(.*?)</dd>", page.split('class="essay"')[0], re.S)
-        block = re.search(r'<dl class="cs-stats">(.*?)</dl>', page, re.S)
-        stats = re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", block.group(1), re.S) if block else []
-        tldr = re.search(r'<aside class="tldr"[^>]*>.*?<p class="label">[^<]*</p>\s*<p>(.*?)</p>', page, re.S)
-        dates = next((n for n in ld_nodes(page) if n.get("@type") == "Article"), {})
-        lines = [f"\n### {h1}", f"URL: {url}"]
-        if dates:
-            lines.append(f"Published: {dates.get('datePublished')} | Updated: {dates.get('dateModified')}")
-        lines.append(f"Summary: {text(tldr.group(1)) if tldr else desc}")
-        for k, v in facts:
-            lines.append(f"- {text(k)}: {text(v)}")
-        if stats:
-            lines.append("Key metrics:")
-            lines += [f"- {text(k)}: {text(v)}" for k, v in stats]
-        out.append("\n".join(lines))
-    return "\n".join(out) + "\n"
+# RSS: keep each kept item exactly as it was, minus the essays no longer listed.
+feed = read("feed.xml")
+keep = {k: m for m in re.findall(r"    <item>.*?</item>\n", feed, re.S) for k in ESSAYS if f"/{k}.html" in m}
+assert len(keep) == len(ESSAYS)
+i, j = feed.index("    <item>"), feed.index("  </channel>")
+feed = feed[:i] + "".join(keep[k] for k in ESSAYS) + feed[j:]
+last = max(article(f"writing/{k}.html")["dateModified"][:10] for k in ESSAYS)
+feed = re.sub(r"<lastBuildDate>.*?<", "<lastBuildDate>" + format_datetime(datetime.fromisoformat(last).replace(hour=9, tzinfo=timezone.utc)) + "<", feed)
+(ROOT / "feed.xml").write_text(feed, "utf-8")
 
-
-def essays():
-    out = ["## Building Momentum essays (full text)"]
-    for path in sorted((ROOT / "_writing").glob("*.md"), reverse=True):
-        head, body = path.read_text(encoding="utf-8").split("\n---\n", 1)
-        meta = dict(line.split(": ", 1) for line in head.strip().splitlines())
-        slug = path.stem.split("-", 1)[1]
-        lines = [f"\n### {meta['title']}",
-                 f"URL: {SITE}/writing/{slug}.html",
-                 f"Published: {meta['date']}" + (f" | Updated: {meta['dateModified']}" if "dateModified" in meta else "")]
-        if meta.get("tldr"):
-            lines.append(f"Summary: {meta['tldr']}")
-        if meta.get("update"):
-            lines.append(f"Update: {meta['update']}")
-        body = re.sub(r"\]\((/[^)]*)\)", lambda m: f"]({SITE}{m.group(1)})", body.strip())
-        body = re.sub(r"^#{3,4} ", "#### ", body, flags=re.M)
-        lines.append("\n" + body)
-        out.append("\n".join(lines))
-    return "\n".join(out) + "\n"
-
-
-def main():
-    parts = [ENTITY, verified_results(), services(), faqs(), case_studies(), essays()]
-    OUT.write_text("\n".join(parts), encoding="utf-8")
-    print(f"Wrote {OUT.name} ({OUT.stat().st_size:,} bytes)")
-
-
-if __name__ == "__main__":
-    main()
+# Sitemap: lastmod comes from the page's own dateModified, else from the entry already there
+# (edit that entry's date when a core page changes).
+old = dict(re.findall(r"<loc>([^<]*)</loc>\s*<lastmod>([^<]*)<", read("sitemap.xml")))
+rows = []
+def add(p, pri, d=None):
+    u = f"{SITE}/{p}"
+    d = d or old.get(u) or date.today().isoformat()
+    rows.append(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>{pri}</priority>\n  </url>")
+for p, _, pri in PAGES:
+    add(p, pri)
+for k in ORDER:
+    add(f"work/{k}.html", "0.8", article(f"work/{k}.html")["dateModified"][:10])
+for k in ESSAYS:
+    add(f"writing/{k}.html", "0.6", article(f"writing/{k}.html")["dateModified"][:10])
+(ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n", "utf-8")
+print(f"llms.txt, llms-full.txt, feed.xml ({len(ESSAYS)}), sitemap.xml ({len(rows)})")

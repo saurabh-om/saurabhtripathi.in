@@ -25,6 +25,11 @@ Running this script:
 
 Usage: python3 build-writing.py
 """
+
+import sys
+if "--old-design" not in sys.argv:
+    sys.exit("This script still writes the old page design. Edit writing/*.html directly, then run build-llms.py.")
+
 import html
 import json
 import re

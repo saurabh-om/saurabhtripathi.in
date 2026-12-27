@@ -1,4 +1,4 @@
-// cookie-banner.js — minimal consent + conditional GA4 loader
+// cookie-banner.js: minimal consent + conditional GA4 loader
 (function () {
   'use strict';
 
@@ -27,7 +27,7 @@
   }
   if (stored === 'decline') return;
 
-  // No decision yet — show banner
+  // No decision yet: show banner
   function renderBanner() {
     var b = document.createElement('div');
     b.className = 'cookie-banner';

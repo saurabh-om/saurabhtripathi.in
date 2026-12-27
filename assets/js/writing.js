@@ -14,14 +14,14 @@
     function wait(ms, f) { setTimeout(function g() { v.on && !D.hush && !document.hidden ? f() : setTimeout(g, 400); }, ms); }
     function type(o, done) {
       var p = $('.typed', cur), i = 0; p.classList.remove('rest'); p.textContent = '';
-      (function step() { i++; p.textContent = o.x.slice(0, i); if (i >= o.x.length) { p.classList.add('rest'); return done(); } var c = o.x[i - 1], d = 24 + Math.random() * 34; if (/[.?!…]/.test(c)) d = 420; else if (/[,:—]/.test(c)) d = 210; else if (c === '\n') d = 300; else if (c === ' ' && Math.random() < .09) d = 190; wait(d, step); })();
+      (function step() { i++; p.textContent = o.x.slice(0, i); if (i >= o.x.length) { p.classList.add('rest'); return done(); } var c = o.x[i - 1], d = 24 + Math.random() * 34; if (/[.?!…]/.test(c)) d = 420; else if (/[,:]/.test(c)) d = 210; else if (c === '\n') d = 300; else if (c === ' ' && Math.random() < .09) d = 190; wait(d, step); })();
     }
     function turn() {
       var o = O[n]; from.classList.add('off'); type(o, function () { link(o); from.classList.remove('off'); wait(3600, function () {
         n = (n + 1) % O.length; var next = document.createElement('div'); next.className = 'sheet2 b1'; next.innerHTML = '<header><span>Issue ' + O[n].n + '</span><span>' + O[n].d + '</span></header><p class="typed"></p>'; box.insertBefore(next, cur.nextSibling); next.offsetWidth; var old = cur; old.classList.add('away'); from.classList.add('off'); next.className = 'sheet2'; cur = next; setTimeout(function () { old.remove(); }, 1100); wait(900, turn);
       }); });
     }
-    $('.typed', cur).textContent = ''; from.classList.add('off'); setTimeout(turn, 900);
+    $('.typed', cur).removeAttribute('data-t'); from.classList.add('off'); setTimeout(turn, 900);
   })();
 
   // Columns and list point at each other.
@@ -41,7 +41,7 @@
   // The calendar walks through the only days that were used.
   (function () {
     var cal = $('.cal'), days = all('.cal .is'), a = $('.calsay a'), k = -1, U, hold = 0;
-    function show(j) { if (j === k) return; k = j; days.forEach(function (d) { d.classList.toggle('on', +d.dataset.i === j); }); a.classList.add('off'); clearTimeout(U); U = setTimeout(function () { a.href = I[j].u; a.innerHTML = '<span>' + I[j].d + '</span><b>' + esc(I[j].t) + '</b>'; a.classList.remove('off'); }, calm ? 0 : 320); }
+    function show(j) { if (j === k) return; k = j; days.forEach(function (d) { d.classList.toggle('on', +d.dataset.i === j); }); a.classList.add('off'); clearTimeout(U); U = setTimeout(function () { a.href = I[j].u; a.removeAttribute('data-t'); a.removeAttribute('aria-label'); a.innerHTML = '<span>' + I[j].d + '</span><b>' + esc(I[j].t) + '</b>'; a.classList.remove('off'); }, calm ? 0 : 320); }
     days.forEach(function (d) { d.addEventListener('pointerenter', function () { hold = Date.now() + 5000; show(+d.dataset.i); }); d.addEventListener('click', function () { hold = Date.now() + 9000; show(+d.dataset.i); }); });
     if (calm) { cal.classList.add('go'); return show(I.length - 1); }
     D.once(cal, function () { cal.classList.add('go'); var v = seenBy(cal, {}); setTimeout(function () { show(I.length - 1); setInterval(function () { if (v.on && !D.hush && !document.hidden && Date.now() > hold) show((k + I.length - 1) % I.length); }, 2600); }, 2300); }, .25);

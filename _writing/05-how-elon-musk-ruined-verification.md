@@ -9,7 +9,7 @@ related_writing: why-your-social-media-management-doesnt-work, why-your-brand-is
 ---
 Hey there,
 
-If you remember a time when getting that precious blue checkmark on Twitter actually meant something, then you know exactly what changed once Elon Musk decided to overhaul the verification process. It used to signal credibility, authenticity, and a level of trust—you couldn’t buy it; you had to earn it.
+If you remember a time when getting that precious blue checkmark on Twitter actually meant something, then you know exactly what changed once Elon Musk decided to overhaul the verification process. It used to signal credibility, authenticity, and a level of trust. You couldn’t buy it; you had to earn it.
 
 **So, what happened?** In late 2022, Musk introduced a subscription model for Twitter Blue, effectively allowing anyone with a credit card to purchase that once-exclusive badge. Suddenly, the distinction between actual celebrities, reputable brands, or industry experts and random trolls with $8 a month to spare became incredibly blurry.
 
@@ -23,7 +23,7 @@ Here’s the kicker:
 
 **What Should You Do About It?**
 
-- **Build Brand Authority Elsewhere:** Focus on platforms that prioritize real credentials—like LinkedIn’s endorsements or even guest-contributing to trusted publications.
+- **Build Brand Authority Elsewhere:** Focus on platforms that prioritize real credentials, like LinkedIn’s endorsements or even guest-contributing to trusted publications.
 - **Emphasize Social Proof:** Testimonials, industry awards, and user-generated content can become your new “badge” of authenticity.
 - **Engage Your Community:** A badge is less powerful than an active, loyal audience who openly vouches for you.
 

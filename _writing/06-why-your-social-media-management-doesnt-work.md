@@ -15,15 +15,15 @@ Let me guess: You’ve got a social media manager (or an entire team) pumping ou
 
 **Three Major Pitfalls**
 
-- **Lack of Clarity:** You can’t measure success if you don’t define what success means—brand awareness, leads, sales, or community engagement? Pick a metric, any metric, but pick something.
+- **Lack of Clarity:** You can’t measure success if you don’t define what success means: brand awareness, leads, sales, or community engagement? Pick a metric, any metric, but pick something.
 - **Misaligned Content:** If your audience wants quick tips or behind-the-scenes glimpses, but you keep dishing out salesy posts, guess what? You lose them.
-- **Zero Engagement Strategy:** Responding to comments once a week doesn’t cut it. Engagement isn’t a chore—it’s an opportunity to build trust and spark conversation.
+- **Zero Engagement Strategy:** Responding to comments once a week doesn’t cut it. Engagement isn’t a chore. It’s an opportunity to build trust and spark conversation.
 
 **How to Fix It**
 
 - **Step 1: Set Clear KPIs.** Decide what you want each platform to achieve. Instagram might be for brand appeal, LinkedIn for lead gen, Twitter for real-time announcements.
 - **Step 2: Audit Your Content.** Evaluate your last 30 days of posts. Do they match your audience’s interests or your brand’s unique selling points? If not, pivot.
-- **Step 3: Engage, Engage, Engage.** Talk to people in the comments, ask open-ended questions, run polls, and actually reply—fast. According to Sprout Social, 79% of users expect a brand to respond within a day.
+- **Step 3: Engage, Engage, Engage.** Talk to people in the comments, ask open-ended questions, run polls, and actually reply, fast. According to Sprout Social, 79% of users expect a brand to respond within a day.
 
 **Bottom Line** Consistent posting is good, but consistent strategy is better. If your social media presence is simply “there,” you’re missing the point. Make every post serve a purpose, or don’t bother hitting “publish” at all.
 

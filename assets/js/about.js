@@ -7,11 +7,10 @@
   // Three words, three photographs.
   (function () {
     var fan = $('.fan'), fs = all('figure', fan), bs = all('.trio button'), n = 0, held = 0, seen = true;
-    function size() { var g = 12 * 2; fan.style.setProperty('--aw', Math.max(320, (fan.offsetWidth - g) * .8) + 'px'); }
     function go(i) { n = i; fs.forEach(function (f, k) { f.classList.toggle('on', k === i); }); bs.forEach(function (b, k) { b.classList.toggle('on', k === i); b.setAttribute('aria-pressed', k === i); }); }
     function hold(i) { return function () { held = Date.now() + 9000; if (n !== i) go(i); }; }
     fs.forEach(function (f, i) { f.addEventListener('click', hold(i)); }); bs.forEach(function (b, i) { b.addEventListener('click', hold(i)); b.addEventListener('pointerenter', hold(i)); });
-    size(); addEventListener('resize', size); new IntersectionObserver(function (e) { seen = e[0].isIntersecting; }).observe(fan);
+    new IntersectionObserver(function (e) { seen = e[0].isIntersecting; }).observe(fan);
     if (!calm) setInterval(function () { if (seen && !D.hush && !document.hidden && Date.now() > held) go((n + 1) % 3); }, 5200);
   })();
 

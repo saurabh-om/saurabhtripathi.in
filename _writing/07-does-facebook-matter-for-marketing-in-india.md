@@ -9,7 +9,7 @@ related_writing: lead-generation-in-2025, why-your-social-media-management-doesn
 ---
 I get this question at least once a week: “Isn’t Facebook on its way out, especially in India?” With the rise of Instagram, YouTube, and TikTok (yes, even with its ban in India, short-video apps still dominate), you might think Facebook is outdated. But let’s look at the facts before making any snap judgments.
 
-**Facebook’s Reach in India** Despite the noise around other platforms, Facebook remains one of the largest social networks in India. According to Statista, India has the highest number of Facebook users globally—nearly 300 million as of 2023. That’s a massive audience pool you can’t ignore if you’re marketing in this country.
+**Facebook’s Reach in India** Despite the noise around other platforms, Facebook remains one of the largest social networks in India. According to Statista, India has the highest number of Facebook users globally, nearly 300 million as of 2023. That’s a massive audience pool you can’t ignore if you’re marketing in this country.
 
 **But Is It Effective?**
 
@@ -23,7 +23,7 @@ I get this question at least once a week: “Isn’t Facebook on its way out, es
 - **Competition for Attention:** News feed clutter is real. You have to stand out with thumb-stopping creative and a clear message.
 - **Evolving Privacy Regulations:** Data and targeting restrictions may continue to tighten, affecting how brands run campaigns.
 
-**My Take** Facebook isn’t the shiny new toy, but it’s far from obsolete in India. If your brand aligns with the demographics and you’re willing to invest in paid ads or group strategies, it’s still a powerhouse. The key is knowing your audience—if they’re on Facebook, you should be, too.
+**My Take** Facebook isn’t the shiny new toy, but it’s far from obsolete in India. If your brand aligns with the demographics and you’re willing to invest in paid ads or group strategies, it’s still a powerhouse. The key is knowing your audience. If they’re on Facebook, you should be, too.
 
 आपका ही,
 

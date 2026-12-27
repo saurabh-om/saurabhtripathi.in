@@ -26,7 +26,7 @@
     function next() { at = (at + 1) % keys.length; tell(keys[at]); }
     c.addEventListener('pointermove', function (e) { var b = c.getBoundingClientRect(), x = e.clientX - b.left - cx, y = e.clientY - b.top - cy, r = Math.sqrt(x * x + y * y), m = -1, best = 1e9; if (r > R * 1.06) return; for (var i = 0; i < N; i++) { var d = Math.abs(rad(i) - r); if (d < best) { best = d; m = i; } } held = Date.now() + 5000; tell(m); if (calm) { glow = glow.map(function (v, i) { return i === m ? 1 : 0; }); draw(0); } });
     addEventListener('resize', size); size(); new IntersectionObserver(function (e) { seen = e[0].isIntersecting; if (seen && !born) born = performance.now(); }).observe(box);
-    if (calm) { tell(0); glow[0] = 1; draw(0); return; }
+    if (calm) { tell(keys[0]); glow[keys[0]] = 1; draw(0); return; }
     setTimeout(function () { next(); setInterval(function () { if (seen && !D.hush && !document.hidden && Date.now() > held) next(); }, 3800); }, 900);
     requestAnimationFrame(function f(n) { if (n - last > 30) { var dt = Math.min(.05, (n - last) / 1000); last = n; if (seen && !document.hidden) { if (!D.hush) t += dt; glow.forEach(function (v, i) { glow[i] = v + ((i === cur ? 1 : 0) - v) * Math.min(1, dt * 5); }); draw(n); } } requestAnimationFrame(f); });
   })();
@@ -52,13 +52,13 @@
     var box = $('.check'), data = JSON.parse($('#fit').textContent), qa = $('.qa'), step = $('.qa header span'), back = $('.qa header button'), slot = $('.qa .slot2'), rings = all('.grow circle'), ans = [], n = 0; box.hidden = false;
     function paint() { rings.forEach(function (r, i) { r.setAttribute('class', ans[i] === undefined ? '' : 'y' + ans[i]); }); }
     function show(focus) {
-      var d = data.q[n], b = document.createElement('div'); b.className = 'body'; back.hidden = !n; back.textContent = 'Back'; step.textContent = 'Question ' + (n + 1) + ' of 5'; b.innerHTML = '<h4 tabindex="-1">' + d[0] + '</h4><div class="opts"></div>';
+      var d = data.q[n], b = document.createElement('div'); b.className = 'body'; back.hidden = !n; back.textContent = 'Back'; step.textContent = 'Question ' + (n + 1) + ' of 5'; b.innerHTML = '<p class="q" tabindex="-1">' + d[0] + '</p><div class="opts"></div>';
       d[1].forEach(function (t, i) { var v = 2 - i, x = document.createElement('button'); x.type = 'button'; x.textContent = t; if (ans[n] === v) x.className = 'on'; x.addEventListener('click', function () { ans[n] = v; paint(); all('button', b).forEach(function (y) { y.classList.toggle('on', y === x); y.disabled = true; }); setTimeout(function () { n++; n < 5 ? show(true) : result(); }, calm ? 0 : 420); }); $('.opts', b).appendChild(x); });
-      slot.replaceChildren(b); if (focus) $('h4', b).focus({ preventScroll: true });
+      slot.replaceChildren(b); if (focus) $('.q', b).focus({ preventScroll: true });
     }
     function result() {
       var s = ans.reduce(function (a, v) { return a + v; }, 0), r = ans[0] === 0 || ans[4] === 0 || s <= 4 ? 'notfit' : s >= 9 && ans.every(function (v) { return v >= 1; }) ? 'strong' : 'foundation', b = document.createElement('div');
-      b.className = 'body'; b.innerHTML = '<h4 tabindex="-1">' + $('#r-' + r).innerHTML.replace('<!--/-->', '</h4>'); slot.replaceChildren(b); step.textContent = 'Your result'; back.hidden = false; back.textContent = 'Start again'; $('h4', b).focus({ preventScroll: true });
+      b.className = 'body'; b.innerHTML = '<p class="q" tabindex="-1">' + $('#r-' + r).innerHTML.replace('<!--/-->', '</p>'); slot.replaceChildren(b); step.textContent = 'Your result'; back.hidden = false; back.textContent = 'Start again'; $('.q', b).focus({ preventScroll: true });
       if (typeof window.gtag === 'function') window.gtag('event', 'fit_check_complete', { fit_result: r, fit_score: s });
     }
     back.addEventListener('click', function () { if (n > 4) { n = 0; ans = []; } else { n--; ans.length = n + 1; } paint(); show(true); });
@@ -66,6 +66,5 @@
   })();
 
   $('.hush').addEventListener('click', function () { document.documentElement.classList.toggle('still', D.hush); });
-  var creed = $('.creed blockquote'); if (!calm) D.words(creed);
-  D.follow(function () { lamps(); if (!calm) { var b = creed.getBoundingClientRect(); D.fill(creed, (innerHeight * .86 - b.top) / (b.height + innerHeight * .2)); } });
+  D.follow(lamps);
 })();
