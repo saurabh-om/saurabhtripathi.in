@@ -60,3 +60,10 @@ The redesign from Dec 27 is the live design: every page loads `site.css` + `site
 
 1. Push `main` to `origin` (`git push origin main`) to publish the updates to GitHub Pages, only after Saurabh says publish.
 2. Done Dec 16, 2026: GA4 live (`G-K1F9JJ0139`, account "Saurabh Tripathi", loaded only after cookie consent). Search Console URL-prefix property `https://saurabhtripathi.in/` verified via `google13e538914708ca90.html` (never delete it), sitemap submitted, linked to GA4.
+
+## Preloader and speed pass (Dec 28, 2026)
+
+- Home preloader (`assets/js/home.js`, `open()`): the veil sentence flies to the real `h1` by measuring the first word's letters, not the `.h1` boxes (their widths differ). `h1` is split by `slot()` before measuring, the swap happens on the animation's `onfinish`, and `html{scrollbar-gutter:stable}` keeps vw-based type the same size when scrolling unlocks. Keep all four or the headline jumps.
+- `light()` in `site.js` builds each WebGL canvas only when it is within 500px of the screen and stops its loop when off screen.
+- Waiting steps are dimmed with `color`, not `opacity`, so text keeps 4.5:1 contrast.
+- The page logo is `wordmark.webp` / `wordmark-light.webp` (300px); the PNGs stay as source for `build-og-cases.py`.

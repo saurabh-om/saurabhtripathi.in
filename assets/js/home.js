@@ -7,27 +7,31 @@
   // The headline: one word gives way to the next. The page opens on the same sentence.
   var WORDS = ['Momentum', 'Curiosity', 'Patience', 'Honesty', 'Craft'];
   var h1 = $('.hero .h1');
+  var turn = calm ? null : slot($('.w', h1), 'Momentum'); // split first, so both sentences are built from the same letters
   function open() {
     var veil = $('.veil');
     if (!root.classList.contains('boot')) { cycle(); return Promise.resolve(); }
     return new Promise(function (done) {
-      var o = false;
+      var o = false, skip = false;
+      // Letters are measured, not boxes: the two boxes have different widths.
       function leave() {
-        if (o) return; o = true; var v = $('.h1', veil), a = v.getBoundingClientRect(), b = h1.getBoundingClientRect(); $('u', veil).style.opacity = 0;
-        v.animate([{ transform: 'none' }, { transform: 'translate(' + (b.left - a.left) + 'px,' + (b.top - a.top) + 'px)' }], { duration: 1050, easing: 'cubic-bezier(.6,0,.15,1)', fill: 'forwards' });
+        if (o) return; o = true; var v = $('.h1', veil), w = $('.slot', v); w.style.transition = 'none'; w.style.width = '';
+        if (!(window.CSS && CSS.supports('scrollbar-gutter', 'stable'))) root.style.overflow = 'visible'; // scrollbar back before measuring
+        var a = $('.slot>span:last-child', v).getBoundingClientRect(), b = $('.slot>span', h1).getBoundingClientRect(); $('u', veil).style.opacity = 0;
+        var fly = v.animate([{ transform: 'none' }, { transform: 'translate(' + (b.left - a.left) + 'px,' + (b.top - a.top) + 'px)' }], { duration: 1050, easing: 'cubic-bezier(.6,0,.15,1)', fill: 'forwards' });
         veil.style.animation = 'none'; veil.animate([{ backgroundColor: '#fff' }, { backgroundColor: '#fff', offset: .35 }, { backgroundColor: '#fff0' }], { duration: 1250, fill: 'forwards' });
-        setTimeout(function () { root.classList.remove('boot'); try { sessionStorage.setItem('seen', 1); } catch (e) { } cycle(); done(); }, 1060);
+        fly.onfinish = function () { root.classList.remove('boot'); root.style.overflow = ''; try { sessionStorage.setItem('seen', 1); } catch (e) { } cycle(); done(); };
       }
       ready.then(function () {
         var set = slot($('.w', veil), 'Curiosity'), u = $('u', veil), seq = ['Patience', 'Craft', 'Momentum'];
         requestAnimationFrame(function () { play(3000, function (p) { u.style.setProperty('--v', soft(p)); }); });
-        seq.forEach(function (w, i) { setTimeout(function () { if (!o) set(w); }, 700 + i * 780); });
-        setTimeout(leave, 3350); veil.addEventListener('click', function () { set('Momentum'); setTimeout(leave, 900); }, { once: true });
+        seq.forEach(function (w, i) { setTimeout(function () { if (!o && !skip) set(w); }, 700 + i * 780); });
+        setTimeout(leave, 3350); veil.addEventListener('click', function () { skip = true; if ($('.slot>span:last-child', veil).textContent !== 'Momentum') set('Momentum'); setTimeout(leave, 1000); }, { once: true });
       });
     });
   }
   function cycle() {
-    if (calm) return; var el = $('.w', h1), set = slot(el, 'Momentum'), i = 0, seen = true;
+    if (calm) return; var set = turn, i = 0, seen = true;
     new IntersectionObserver(function (e) { seen = e[0].isIntersecting; }).observe(h1);
     (function next() {
       setTimeout(function () {

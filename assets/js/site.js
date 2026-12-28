@@ -12,8 +12,12 @@
   var D = window.Draft = { hush: calm }, root = document.documentElement, ready = document.fonts ? document.fonts.ready : Promise.resolve(); if (!calm) root.classList.add('pin');
 
   // Light: two warm tones and a trace of blue, folding slowly into each other.
+  // Nothing is built until the canvas is near the screen, and the shader compiles off the main thread where the browser allows it.
   function light(c, k, seed, dusk) {
-    var gl = c && c.getContext('webgl', { antialias: false, alpha: false }); if (!gl) return;
+    if (!c) return; var near = new IntersectionObserver(function (e) { if (!e[0].isIntersecting) return; near.disconnect(); paint(c, k, seed, dusk); }, { rootMargin: '500px 0px' }); near.observe(c);
+  }
+  function paint(c, k, seed, dusk) {
+    var gl = c.getContext('webgl', { antialias: false, alpha: false }); if (!gl) return;
     var F = 'precision highp float;uniform vec2 r;uniform float t,k,z;' +
       'float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}' +
       'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*f*(f*(f*6.-15.)+10.);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}' +
@@ -25,14 +29,18 @@
       'o+=(h(gl_FragCoord.xy)-.5)*.008;gl_FragColor=vec4(o,1.);}';
     function sh(y, s) { var x = gl.createShader(y); gl.shaderSource(x, s); gl.compileShader(x); return x; }
     var P = gl.createProgram(); gl.attachShader(P, sh(gl.VERTEX_SHADER, 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}')); gl.attachShader(P, sh(gl.FRAGMENT_SHADER, F)); gl.linkProgram(P);
-    if (!gl.getProgramParameter(P, gl.LINK_STATUS)) return;
+    var K = gl.getExtension('KHR_parallel_shader_compile'); c.style.visibility = 'hidden';
+    (function wait() { if (K && !gl.getProgramParameter(P, K.COMPLETION_STATUS_KHR)) return setTimeout(wait, 30); if (gl.getProgramParameter(P, gl.LINK_STATUS)) run(); })();
+    function run() {
     gl.useProgram(P); gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
     var L = gl.getAttribLocation(P, 'p'); gl.enableVertexAttribArray(L); gl.vertexAttribPointer(L, 2, gl.FLOAT, false, 0, 0);
-    var ur = gl.getUniformLocation(P, 'r'), ut = gl.getUniformLocation(P, 't'), T = seed, last = 0, on = false; gl.uniform1f(gl.getUniformLocation(P, 'k'), k); gl.uniform1f(gl.getUniformLocation(P, 'z'), dusk ? 1 : 0);
+    var ur = gl.getUniformLocation(P, 'r'), ut = gl.getUniformLocation(P, 't'), T = seed, last = 0, on = false, going = false; gl.uniform1f(gl.getUniformLocation(P, 'k'), k); gl.uniform1f(gl.getUniformLocation(P, 'z'), dusk ? 1 : 0);
     function draw() { gl.uniform1f(ut, T); gl.drawArrays(gl.TRIANGLES, 0, 3); }
     new ResizeObserver(function () { c.width = Math.max(2, c.offsetWidth * .4 | 0); c.height = Math.max(2, c.offsetHeight * .4 | 0); gl.viewport(0, 0, c.width, c.height); gl.uniform2f(ur, c.width, c.height); draw(); }).observe(c);
-    new IntersectionObserver(function (e) { on = e[0].isIntersecting; }).observe(c);
-    if (!calm) requestAnimationFrame(function f(n) { if (n - last > 30) { if (on && !D.hush) { T += Math.min(.05, (n - last) / 1000) * 1.5; draw(); } last = n; } requestAnimationFrame(f); });
+    c.style.visibility = ''; if (calm) return; if (c.animate) c.animate({ opacity: [0, getComputedStyle(c).opacity] }, 700);
+    new IntersectionObserver(function (e) { on = e[0].isIntersecting; if (on && !going) { going = true; requestAnimationFrame(f); } }).observe(c);
+    function f(n) { if (!on) { going = false; return; } if (n - last > 30) { if (!D.hush) { T += Math.min(.05, (n - last) / 1000) * 1.5; draw(); } last = n; } requestAnimationFrame(f); }
+    }
   }
   light($('.foot canvas'), 1, 25, true);
 
