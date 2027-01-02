@@ -20,6 +20,7 @@ Client names in case studies are left out unless the client is named on the page
 - B2B SaaS (SEO): Google clicks from 511 to 9,370 a month in fifteen months, zero paid backlinks
 - Dubai business setup consultancy (Meta ads): 138 leads in six weeks at AED 14.49 each, cost per lead 48% lower after a week-two rebuild
 - State government department (Meta ads): 1.6 crore views of welfare scheme videos for ₹1.12 lakh
+- Hotel New Year’s Eve party (Meta ads to WhatsApp): 250+ passes sold, by the organiser’s estimate, on about ₹52,000 of ad spend
 - Job aggregator (SEO): average Google position from 26.1 to 8.8 in six months, 12.2× the impressions
 - Common Indian, an in-house Instagram page: 3.89M organic views in 128 days
 - Hindi news network: 525K views in two months, then 1.2M+ in one, with Facebook views up 343%
@@ -215,6 +216,18 @@ Mostly accessibility, not speed. A viewport tag added by Divi blocked pinch-zoom
 
 Not directly. PageSpeed’s score is a lab test on a simulated device, while Google’s ranking signals use real-visitor data and relevance matters far more. A fast, accessible site removes a handicap for people, search engines and AI assistants rather than earning a boost on its own.
 
+### Do WhatsApp ads work better than website ads for selling event tickets?
+
+They did for this hotel’s New Year’s Eve party. The website ads led to more than 100 started checkouts and almost no online payments, while the WhatsApp ads started more than 1,250 conversations and brought in most of the 250+ passes sold. The two ran one after the other with different budgets, so it is one good example, not proof for every event.
+
+### Why do people start a checkout and not pay?
+
+For a group event, often because they still have questions. Food, children’s prices and seating all need an answer before someone pays for five or ten people. Check the payment tracking first. If it is correct, give people a quick way to ask.
+
+### How much did the New Year’s Eve campaign cost?
+
+About ₹52,000 in Meta ad spend, including GST and excluding the agency fee. The budget stayed small because the audience was one city and the towns around it, and by the end each person reached had seen the WhatsApp ads nearly six times on average.
+
 ### Can a slow Divi website be made fast without rebuilding it?
 
 Often, yes. Opus Momentum’s site stayed on WordPress and Divi, with no page rebuilt. A custom plugin trims each finished page before it reaches the visitor, and the homepage went from 67 to between 99 and 100 for speed on a phone. If the design or the content is the problem, a redesign is still the right answer.
@@ -294,6 +307,17 @@ Opus Momentum designed and built designmartarchitects.com, a fully animated Word
 - Pages, mobile and desktop: 18
 - Features removed: 0
 - Home hero photo on phones: 521→45KB
+
+### Why we stopped sending party guests to a checkout page
+
+https://saurabhtripathi.in/work/hotel-new-years-eve-whatsapp-ads.html
+
+A hotel in central India wanted to sell passes for its New Year’s Eve party. Our first Meta ads sent people to the booking page, where more than 100 started a checkout and almost none paid. Within a week we pointed the ads at WhatsApp instead. That started more than 1,250 conversations. In all, the ads sold more than 250 passes on about ₹52,000 of spend including GST, most of them through WhatsApp.
+
+- Passes sold: 250+
+- WhatsApp conversations: 1,250+
+- Ad spend, with GST: ₹52,000
+- Lower cost per conversation by the last week: 30%
 
 ### What a Hindi news network taught me about killing my own plan
 

@@ -38,6 +38,7 @@ CARDS = {
     "seo-job-aggregator-page-3-to-page-1": ("SEO", "Average Google position", line([(0, .96, "26.1", "Aug 2025", 1, 0), (.8, .38, "14.6", "Dec", 0, 80), (1, .08, "8.8", "Jan 2026", 0, 80)])),
     "common-indian-instagram-lab": ("Organic social", "Views in 128 days", '<p class="big">3.89M</p><div class="tk">' + '<i></i>' * 260 + '</div><p class="cap">260 reels, nothing spent on promotion</p>'),
     "wordpress-pagespeed-100-design-mart": ("Website speed", "", picture("design-mart-home-desktop.webp", "0 0") + '<div class="hs"><b>100</b><b>100</b><b>100</b><b>100</b></div>'),
+    "hotel-new-years-eve-whatsapp-ads": ("Meta ads", "Passes sold for one night", '<p class="big">250+</p><div class="dt">' + '<i></i>' * 250 + '</div><p class="cap">On about ₹52,000 of ad spend</p>'),
     "hindi-news-network-social-and-website": ("Social and website", "Views", bars([("525K", "October and November", 140, 0), ("1.2M+", "December", 320, 1)])),
     "divi-website-speed-67-to-100": ("Website speed", "PageSpeed performance", DIAL),
     "rural-healthcare-mis": ("Custom build", "Patients recorded", '<p class="big">20,000+</p><div class="dt">' + '<i></i>' * 300 + '</div><p class="cap">Across 300+ villages</p>'),

@@ -97,3 +97,10 @@
 /* service pages */
 .svc.top .wrap{padding-bottom:clamp(44px,5vw,76px)}.stat.three{grid-template-columns:repeat(3,1fr)}.es2 .no li{position:relative;padding:14px 0 14px 28px;border-top:1px solid var(--line)}.es2 .no li:last-child{border-bottom:1px solid var(--line)}.es2 .no li::before{content:"";position:absolute;left:2px;top:1.72em;width:11px;height:1.5px;background:var(--hot)}
 @media (max-width:760px){.stat.three{grid-template-columns:1fr 1fr}.stat.three>div:last-child{grid-column:1/-1}}
+
+/* new year's eve: the same question, two places to take it */
+.cht .bd{display:grid;place-items:center}.cht .bd>div{grid-area:1/1;transition:opacity .6s,transform 1s var(--ease)}.ck{width:min(350px,100%);background:#fff;border-radius:22px;padding:clamp(20px,2.2vw,28px);box-shadow:0 0 0 1px #7a34060d,0 30px 80px #7a34062b}.ck p{margin:0}.ck .ct{font-size:clamp(20px,2vw,25px);letter-spacing:-.04em;font-weight:620;margin-bottom:10px}.ck .cr{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--line);font-size:15.5px;color:var(--text)}.ck .cr span+span{color:var(--ink);font-weight:560}.ck .cp{margin-top:10px;padding:11px;border-radius:99px;background:#efe7df;color:#6b5a4c;text-align:center;font-size:15.5px;font-weight:560}
+.bb{display:grid;gap:9px;width:min(430px,100%)}.bb p{margin:0;justify-self:end;padding:11px 17px;border-radius:19px 19px 5px 19px;background:#fff;box-shadow:0 10px 30px #7a340614;font-size:16px;font-weight:520;transition:opacity .5s,transform .8s var(--ease)}.bb .me{justify-self:start;border-radius:19px 19px 19px 5px;background:var(--hot);color:#2c1203}
+.bb .il{justify-self:center;padding:4px 0 0;background:none;box-shadow:none;font-size:13.5px;font-weight:450;color:#6b4327}
+.cht[data-s="0"] .bb p{opacity:0;transform:translateY(14px)}.cht[data-s="1"] .ck{opacity:0;transform:translateY(-14px)}.cht[data-s="1"] .bb p{transition-delay:calc(var(--i)*.28s + .25s)}
+@media (max-width:860px){.ck{padding:16px 20px}.ck .cr{padding:7px 0;font-size:14.5px}.ck .cp{padding:9px;margin-top:6px}.bb{gap:7px}.bb p{font-size:15px;padding:9px 15px}}

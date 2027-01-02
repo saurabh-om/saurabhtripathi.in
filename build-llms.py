@@ -15,7 +15,7 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://saurabhtripathi.in"
-ORDER = ["seo-saas-18x-organic-growth", "dubai-business-setup-meta-ads", "state-government-welfare-awareness-meta", "seo-job-aggregator-page-3-to-page-1", "common-indian-instagram-lab", "wordpress-pagespeed-100-design-mart", "hindi-news-network-social-and-website", "divi-website-speed-67-to-100", "rural-healthcare-mis", "career-weaver-brand-and-website", "archeluxe-brand-identity", "truly-organik-brand-and-packaging"]
+ORDER = ["seo-saas-18x-organic-growth", "dubai-business-setup-meta-ads", "state-government-welfare-awareness-meta", "seo-job-aggregator-page-3-to-page-1", "common-indian-instagram-lab", "wordpress-pagespeed-100-design-mart", "hotel-new-years-eve-whatsapp-ads", "hindi-news-network-social-and-website", "divi-website-speed-67-to-100", "rural-healthcare-mis", "career-weaver-brand-and-website", "archeluxe-brand-identity", "truly-organik-brand-and-packaging"]
 ESSAYS = ["your-b2b-youtube-channel-is-a-parking-lot", "what-the-previous-agency-did-not-deliver-means", "questions-to-ask-a-marketing-agency-before-hiring", "why-some-brands-shouldnt-hire-a-marketing-agency", "lead-generation-in-2025", "is-your-marketing-agency-lying-to-you"]
 PAGES = [("", "Home", "1.0"), ("about.html", "About", "0.8"), ("work.html", "Work", "0.9"), ("opus-momentum.html", "Opus Momentum", "0.9"), ("services/seo-and-ai-search.html", "SEO and AI search", "0.9"), ("services/paid-advertising.html", "Paid advertising", "0.9"), ("writing.html", "Writing", "0.7"), ("contact.html", "Contact", "0.7")]
 
@@ -65,6 +65,7 @@ FACTS = FACTS.replace("THREADS", re.search(r'href="(https://www\.threads\.[^"]*)
 RESULTS = """- B2B SaaS (SEO): Google clicks from 511 to 9,370 a month in fifteen months, zero paid backlinks
 - Dubai business setup consultancy (Meta ads): 138 leads in six weeks at AED 14.49 each, cost per lead 48% lower after a week-two rebuild
 - State government department (Meta ads): 1.6 crore views of welfare scheme videos for ₹1.12 lakh
+- Hotel New Year’s Eve party (Meta ads to WhatsApp): 250+ passes sold, by the organiser’s estimate, on about ₹52,000 of ad spend
 - Job aggregator (SEO): average Google position from 26.1 to 8.8 in six months, 12.2× the impressions
 - Common Indian, an in-house Instagram page: 3.89M organic views in 128 days
 - Hindi news network: 525K views in two months, then 1.2M+ in one, with Facebook views up 343%

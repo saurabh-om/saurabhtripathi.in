@@ -32,6 +32,7 @@
 - [Why I spent the first three weeks of an SEO project not doing SEO](https://saurabhtripathi.in/work/seo-job-aggregator-page-3-to-page-1.html): How an AI job aggregator moved from page 3 to page 1 on Google in six months against Naukri and Indeed, by fixing JavaScript rendering and gated content.
 - [Why I tested our Instagram method on my own page before selling it](https://saurabhtripathi.in/work/common-indian-instagram-lab.html): Common Indian, the in-house Instagram page that proved our organic method: 3.89M views, 5.01% engagement and 40K+ shares in four months, zero paid push.
 - [Taking a finished WordPress site to PageSpeed 100 without cutting a thing](https://saurabhtripathi.in/work/wordpress-pagespeed-100-design-mart.html): How I took a live, fully animated WordPress and Divi site for Bhopal architects Design Mart to 100 on all 18 pages in PageSpeed, with nothing removed.
+- [Why we stopped sending party guests to a checkout page](https://saurabhtripathi.in/work/hotel-new-years-eve-whatsapp-ads.html): A hotel’s New Year’s Eve ads filled checkouts that almost nobody paid for. We moved them to WhatsApp and sold 250+ passes on about ₹52,000 of ad spend.
 - [What a Hindi news network taught me about killing my own plan](https://saurabhtripathi.in/work/hindi-news-network-social-and-website.html): How one format pivot took a Bhopal Hindi news network from 525K views across two months to 1.2M+ in one, plus a website rebuild that doubled mobile speed.
 - [We sell websites, and our own homepage scored 67 for speed](https://saurabhtripathi.in/work/divi-website-speed-67-to-100.html): My agency's own Divi homepage scored 67 for speed on a phone. How we took it to 100 without a redesign, what we broke, and what the score doesn't prove.
 - [Building patient records for clinics that work without a network](https://saurabhtripathi.in/work/rural-healthcare-mis.html): How we built Aarogya Sarthi, a records system for NGO mobile medical units in rural India that copes with patchy networks: 20,000+ patients, 300+ villages.
@@ -44,6 +45,7 @@
 - B2B SaaS (SEO): Google clicks from 511 to 9,370 a month in fifteen months, zero paid backlinks
 - Dubai business setup consultancy (Meta ads): 138 leads in six weeks at AED 14.49 each, cost per lead 48% lower after a week-two rebuild
 - State government department (Meta ads): 1.6 crore views of welfare scheme videos for ₹1.12 lakh
+- Hotel New Year’s Eve party (Meta ads to WhatsApp): 250+ passes sold, by the organiser’s estimate, on about ₹52,000 of ad spend
 - Job aggregator (SEO): average Google position from 26.1 to 8.8 in six months, 12.2× the impressions
 - Common Indian, an in-house Instagram page: 3.89M organic views in 128 days
 - Hindi news network: 525K views in two months, then 1.2M+ in one, with Facebook views up 343%
